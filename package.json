@@ -1,6 +1,6 @@
 {
   "name": "plan-to-paper",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PDF plan templates: hyperlinked planners for print and e-ink, prefilled from your vault.",
   "private": true,
   "license": "MIT",

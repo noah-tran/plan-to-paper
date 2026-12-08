@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-08
+
+A maintenance release that meets the review rules for Obsidian's community plugin list. The planners it makes are unchanged.
+
+### Fixed
+
+- The plugin file no longer contains code that starts a background worker. It came from a library that the plugin never uses to
+  draw pictures; its asynchronous decoder is replaced by a plain one, and the build now fails if worker code, `eval` or
+  `new Function` ever appear in the plugin file.
+- Timers use the Obsidian window (`window.setTimeout`), as Obsidian's guidelines ask.
+
+### Changed
+
+- The README says how to install the plugin from the community list or by hand from the latest release, and no longer says that
+  the plugin is not listed yet.
+- Releases are built by a GitHub workflow from a pushed tag: it runs the checks, builds `main.js`, signs a build provenance
+  attestation for the three release files and drafts the release.
+- A contributing guide (CONTRIBUTING.md) describes the setup, the commands, the project rules, how to report a bug and how to make a
+  release.
+
 ## [0.1.0] - 2026-12-08
 
 The first release.
