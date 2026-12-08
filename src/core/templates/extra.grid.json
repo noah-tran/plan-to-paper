@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "extra.grid",
+  "kind": "extra",
+  "orientations": ["portrait", "landscape"],
+  "header": { "type": "header", "title": "{title}", "crumbs": ["parent"] },
+  "columns": [{ "width": 1, "blocks": [{ "type": "squareGrid", "fill": true, "spacing": 14 }] }]
+}

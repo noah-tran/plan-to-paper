@@ -1,0 +1,129 @@
+{
+  "formats": {
+    "tasksEmoji": true,
+    "inlineFields": true,
+    "dayPlanner": true
+  },
+  "lines": {
+    "5": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dash",
+      "dates": {}
+    },
+    "6": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Star done",
+      "dates": {}
+    },
+    "7": {
+      "status": "done",
+      "statusChar": "X",
+      "text": "Plus done upper",
+      "dates": {}
+    },
+    "8": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Numbered",
+      "dates": {}
+    },
+    "9": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Numbered with a parenthesis",
+      "dates": {}
+    },
+    "10": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Nested four spaces",
+      "dates": {}
+    },
+    "11": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Nested tab",
+      "dates": {}
+    },
+    "12": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Quoted",
+      "dates": {}
+    },
+    "13": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Quoted twice",
+      "dates": {}
+    },
+    "14": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Quote mark glued",
+      "dates": {}
+    },
+    "15": {
+      "status": "cancelled",
+      "statusChar": "-",
+      "text": "Cancelled",
+      "dates": {}
+    },
+    "16": {
+      "status": "other",
+      "statusChar": "/",
+      "text": "In progress",
+      "dates": {}
+    },
+    "17": {
+      "status": "other",
+      "statusChar": "?",
+      "text": "Question",
+      "dates": {}
+    },
+    "18": {
+      "status": "other",
+      "statusChar": "!",
+      "text": "Important",
+      "dates": {}
+    },
+    "19": {
+      "status": "other",
+      "statusChar": "😀",
+      "text": "Astral status",
+      "dates": {}
+    },
+    "20": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "No-break space status",
+      "dates": {}
+    },
+    "21": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Many spaces around",
+      "dates": {}
+    },
+    "22": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Tab after the box",
+      "dates": {}
+    },
+    "23": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "",
+      "dates": {}
+    },
+    "24": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "",
+      "dates": {}
+    }
+  }
+}

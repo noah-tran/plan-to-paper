@@ -1,0 +1,9 @@
+{
+  "id": "plan-to-paper",
+  "name": "Plan to Paper",
+  "version": "0.1.0",
+  "minAppVersion": "0.13.8",
+  "description": "PDF plan templates: hyperlinked planners for print and e-ink, prefilled from your vault.",
+  "author": "noah-tran",
+  "isDesktopOnly": true
+}

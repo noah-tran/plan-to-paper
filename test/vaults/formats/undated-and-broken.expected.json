@@ -1,0 +1,107 @@
+{
+  "formats": {
+    "tasksEmoji": true,
+    "inlineFields": true,
+    "dayPlanner": true
+  },
+  "lines": {
+    "5": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Undated task",
+      "dates": {}
+    },
+    "6": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Undated done task",
+      "dates": {}
+    },
+    "17": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "📅 2026-02-30 not a day",
+      "dates": {}
+    },
+    "18": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Month 📅 2026-13-01",
+      "dates": {}
+    },
+    "19": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Day zero ⏳ 2026-12-00",
+      "dates": {}
+    },
+    "20": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Year too early 📅 0999-12-31",
+      "dates": {}
+    },
+    "21": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Leap day",
+      "dates": {
+        "due": "2028-02-29"
+      }
+    },
+    "22": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Not a leap day 📅 2027-02-29",
+      "dates": {}
+    },
+    "23": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Glued digit 📅 2026-12-051",
+      "dates": {}
+    },
+    "24": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Glued letter 📅 2026-12-05x",
+      "dates": {}
+    },
+    "25": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Date time with an emoji 📅 2026-12-05T09:30",
+      "dates": {}
+    },
+    "26": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Emoji without a date 📅",
+      "dates": {}
+    },
+    "27": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Emoji with a word 📅 soon",
+      "dates": {}
+    },
+    "28": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Field with a bad day [due:: 2026-02-30]",
+      "dates": {}
+    },
+    "29": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Short date 📅 2026-1-5",
+      "dates": {}
+    },
+    "30": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Slashes 📅 2026/12/05",
+      "dates": {}
+    }
+  }
+}

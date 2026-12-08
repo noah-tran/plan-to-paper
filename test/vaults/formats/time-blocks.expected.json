@@ -1,0 +1,517 @@
+{
+  "formats": {
+    "tasksEmoji": true,
+    "inlineFields": true,
+    "dayPlanner": true
+  },
+  "lines": {
+    "5": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Planning",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:30"
+    },
+    "6": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Standup",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:00"
+    },
+    "7": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Call",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block"
+    },
+    "8": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Early call",
+      "dates": {},
+      "time": "07:05",
+      "timeFrom": "block"
+    },
+    "9": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "En dash",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:30"
+    },
+    "10": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Em dash",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:30"
+    },
+    "11": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Minus sign",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:30"
+    },
+    "12": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "09:00-10:30Glued",
+      "dates": {}
+    },
+    "13": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dentist",
+      "dates": {},
+      "time": "14:00",
+      "timeFrom": "block"
+    },
+    "14": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dentist",
+      "dates": {},
+      "time": "14:00",
+      "timeFrom": "block",
+      "end": "15:00"
+    },
+    "15": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Gym",
+      "dates": {},
+      "time": "08:00",
+      "timeFrom": "block",
+      "end": "09:00"
+    },
+    "16": {
+      "status": "cancelled",
+      "statusChar": "-",
+      "text": "Lunch with Sam",
+      "dates": {},
+      "time": "12:00",
+      "timeFrom": "block",
+      "end": "13:00"
+    },
+    "17": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Overnight",
+      "dates": {},
+      "time": "23:00",
+      "timeFrom": "block",
+      "end": "01:00"
+    },
+    "18": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "",
+      "dates": {},
+      "time": "10:00",
+      "timeFrom": "block",
+      "end": "11:00"
+    },
+    "19": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "No-break spaces",
+      "dates": {},
+      "time": "10:00",
+      "timeFrom": "block",
+      "end": "11:00"
+    },
+    "20": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Review",
+      "dates": {
+        "due": "2026-12-05"
+      },
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:30",
+      "priority": 2
+    },
+    "21": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Review",
+      "dates": {
+        "due": "2026-12-05"
+      },
+      "time": "09:00",
+      "timeFrom": "block"
+    },
+    "22": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "25:00 - 26:00 Nope",
+      "dates": {}
+    },
+    "23": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "09:00 - 10:75 Nope",
+      "dates": {}
+    },
+    "24": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "09:000 Nope",
+      "dates": {}
+    },
+    "25": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Call at 09:00 - 10:00 in the middle",
+      "dates": {}
+    },
+    "26": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "2026 plan",
+      "dates": {}
+    },
+    "27": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dinner",
+      "dates": {},
+      "time": "21:00",
+      "timeFrom": "block"
+    },
+    "28": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Glued suffix",
+      "dates": {},
+      "time": "21:00",
+      "timeFrom": "block"
+    },
+    "29": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Breakfast",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block"
+    },
+    "30": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Midnight",
+      "dates": {},
+      "time": "00:00",
+      "timeFrom": "block"
+    },
+    "31": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Just after midnight",
+      "dates": {},
+      "time": "00:30",
+      "timeFrom": "block"
+    },
+    "32": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Noon",
+      "dates": {},
+      "time": "12:00",
+      "timeFrom": "block"
+    },
+    "33": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Lunch",
+      "dates": {},
+      "time": "12:45",
+      "timeFrom": "block"
+    },
+    "34": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dotted",
+      "dates": {},
+      "time": "19:30",
+      "timeFrom": "block"
+    },
+    "35": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dotted capitals",
+      "dates": {},
+      "time": "07:30",
+      "timeFrom": "block"
+    },
+    "36": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dotted glued",
+      "dates": {},
+      "time": "19:30",
+      "timeFrom": "block"
+    },
+    "37": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "No-break space before the suffix",
+      "dates": {},
+      "time": "19:30",
+      "timeFrom": "block"
+    },
+    "38": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Evening",
+      "dates": {},
+      "time": "21:00",
+      "timeFrom": "block",
+      "end": "22:30"
+    },
+    "39": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Morning",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:30"
+    },
+    "40": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Long day",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "22:30"
+    },
+    "41": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Lunch break",
+      "dates": {},
+      "time": "11:00",
+      "timeFrom": "block",
+      "end": "13:00"
+    },
+    "42": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Start only",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:30"
+    },
+    "43": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Afternoon",
+      "dates": {},
+      "time": "13:00",
+      "timeFrom": "block",
+      "end": "14:00"
+    },
+    "44": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Past midnight",
+      "dates": {},
+      "time": "00:00",
+      "timeFrom": "block",
+      "end": "01:00"
+    },
+    "45": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dinner",
+      "dates": {},
+      "time": "21:00",
+      "timeFrom": "block"
+    },
+    "46": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "amazing plan",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block"
+    },
+    "47": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "a message",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block"
+    },
+    "48": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "13:00 pm Nope",
+      "dates": {}
+    },
+    "49": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "0:30 am Nope",
+      "dates": {}
+    },
+    "50": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "10:75 pm Nope",
+      "dates": {}
+    },
+    "51": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "9:00 - 13:00 pm Nope",
+      "dates": {}
+    },
+    "52": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "pmx Nope",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block"
+    },
+    "53": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dinner",
+      "dates": {},
+      "time": "21:00",
+      "timeFrom": "block"
+    },
+    "54": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Breakfast",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block"
+    },
+    "55": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "a.mx Nope",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block"
+    },
+    "56": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Workday",
+      "dates": {},
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "17:00"
+    },
+    "57": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Noon block",
+      "dates": {},
+      "time": "11:30",
+      "timeFrom": "block",
+      "end": "12:30"
+    },
+    "58": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Lunch window",
+      "dates": {},
+      "time": "11:00",
+      "timeFrom": "block",
+      "end": "13:00"
+    },
+    "59": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Before noon",
+      "dates": {},
+      "time": "10:00",
+      "timeFrom": "block",
+      "end": "12:00"
+    },
+    "60": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dinner and dessert",
+      "dates": {},
+      "time": "21:00",
+      "timeFrom": "block",
+      "end": "22:30"
+    },
+    "61": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Late morning",
+      "dates": {},
+      "time": "10:00",
+      "timeFrom": "block",
+      "end": "14:00"
+    },
+    "62": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Late show",
+      "dates": {},
+      "time": "23:00",
+      "timeFrom": "block",
+      "end": "00:30"
+    },
+    "63": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Evening again",
+      "dates": {},
+      "time": "21:00",
+      "timeFrom": "block",
+      "end": "22:30"
+    },
+    "64": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Past midnight again",
+      "dates": {},
+      "time": "00:00",
+      "timeFrom": "block",
+      "end": "01:00"
+    },
+    "65": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Odd range",
+      "dates": {},
+      "time": "00:30",
+      "timeFrom": "block",
+      "end": "13:00"
+    },
+    "66": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "25:00 - 1:00 pm Nope",
+      "dates": {}
+    }
+  }
+}

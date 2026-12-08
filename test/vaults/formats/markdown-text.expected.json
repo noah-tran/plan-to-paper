@@ -1,0 +1,189 @@
+{
+  "formats": {
+    "tasksEmoji": true,
+    "inlineFields": true,
+    "dayPlanner": true
+  },
+  "lines": {
+    "5": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Call mum about the trip",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "6": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Read the docs first",
+      "dates": {}
+    },
+    "7": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Read the spec now",
+      "dates": {}
+    },
+    "8": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "See Project plan and Notes#Heading",
+      "dates": {}
+    },
+    "9": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "See the alias now",
+      "dates": {}
+    },
+    "10": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Embed here",
+      "dates": {}
+    },
+    "11": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Sized embed",
+      "dates": {}
+    },
+    "12": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Image a chart here",
+      "dates": {}
+    },
+    "13": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Check layout",
+      "dates": {}
+    },
+    "14": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Check layout",
+      "dates": {}
+    },
+    "15": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Tags #work and #home/chores stay",
+      "dates": {}
+    },
+    "16": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Old new key point",
+      "dates": {}
+    },
+    "17": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Nested bold italic and bold with italic inside",
+      "dates": {}
+    },
+    "18": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Snake_case_name and 2 * 3 * 4 and a == b",
+      "dates": {}
+    },
+    "19": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Escaped *stars* and [brackets]",
+      "dates": {}
+    },
+    "20": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Code a*b*c and double ` tick",
+      "dates": {}
+    },
+    "21": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Run npm test",
+      "dates": {}
+    },
+    "22": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Clean C:\\ and D:\\",
+      "dates": {}
+    },
+    "23": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Open C:\\",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "24": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Path `not code` here",
+      "dates": {}
+    },
+    "25": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Escape in code a\\*b and c\\*d",
+      "dates": {}
+    },
+    "26": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Hidden word",
+      "dates": {}
+    },
+    "27": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Block id at the end",
+      "dates": {}
+    },
+    "28": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Power 2^10 stays",
+      "dates": {}
+    },
+    "29": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Autolink https://example.com/x done",
+      "dates": {}
+    },
+    "30": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Bare url https://example.com/a_b_c stays",
+      "dates": {}
+    },
+    "31": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Reference text link",
+      "dates": {}
+    },
+    "32": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Unbalanced **stars and [brackets and `ticks",
+      "dates": {}
+    },
+    "33": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Accents é, CJK 日本語 and emoji 😀 with a pair 👨‍👩‍👧",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    }
+  }
+}

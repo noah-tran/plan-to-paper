@@ -1,0 +1,358 @@
+{
+  "formats": {
+    "tasksEmoji": true,
+    "inlineFields": true,
+    "dayPlanner": true
+  },
+  "lines": {
+    "5": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Pay rent",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "6": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Draft plan",
+      "dates": {
+        "scheduled": "2026-12-06"
+      }
+    },
+    "7": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Trip",
+      "dates": {
+        "start": "2026-12-20",
+        "due": "2026-12-22"
+      }
+    },
+    "8": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Invoice",
+      "dates": {
+        "done": "2026-12-04"
+      }
+    },
+    "9": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Report",
+      "dates": {
+        "done": "2026-12-04",
+        "created": "2026-12-01"
+      }
+    },
+    "10": {
+      "status": "cancelled",
+      "statusChar": "-",
+      "text": "Talk",
+      "dates": {
+        "cancelled": "2026-12-02"
+      }
+    },
+    "11": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Upper",
+      "dates": {
+        "due": "2026-12-05",
+        "scheduled": "2026-12-04"
+      }
+    },
+    "12": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Spaced",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "13": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Tight",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "14": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "No-break spaces",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "15": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Meeting",
+      "dates": {
+        "due": "2026-12-05"
+      },
+      "time": "09:30",
+      "timeFrom": "due"
+    },
+    "16": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Meeting",
+      "dates": {
+        "scheduled": "2026-12-05"
+      },
+      "time": "09:30",
+      "timeFrom": "scheduled"
+    },
+    "17": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Zone",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "18": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Offset",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "19": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Created time",
+      "dates": {
+        "created": "2026-12-05"
+      }
+    },
+    "20": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Space separator",
+      "dates": {
+        "due": "2026-12-05"
+      },
+      "time": "14:00",
+      "timeFrom": "due"
+    },
+    "21": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "First time wins",
+      "dates": {
+        "start": "2026-12-05",
+        "due": "2026-12-06"
+      },
+      "time": "08:00",
+      "timeFrom": "start"
+    },
+    "22": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Duplicate",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "23": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Unknown key [owner:: sam]",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "24": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Not a date [due:: tomorrow]",
+      "dates": {}
+    },
+    "25": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Mismatched [due:: 2026-12-05)",
+      "dates": {}
+    },
+    "26": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Wrong time [due:: 2026-12-05T25:00]",
+      "dates": {}
+    },
+    "27": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Wrong seconds [due:: 2026-12-05T09:30:60]",
+      "dates": {}
+    },
+    "28": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Link next to it Plan",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "29": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Link in brackets see",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "30": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Priority",
+      "dates": {
+        "due": "2026-12-05"
+      },
+      "priority": 2
+    },
+    "31": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Highest",
+      "dates": {},
+      "priority": 3
+    },
+    "32": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Medium",
+      "dates": {},
+      "priority": 1
+    },
+    "33": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Low",
+      "dates": {},
+      "priority": 0
+    },
+    "34": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Lowest",
+      "dates": {},
+      "priority": 0
+    },
+    "35": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Emoji first",
+      "dates": {},
+      "priority": 2
+    },
+    "36": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Field first",
+      "dates": {},
+      "priority": 0
+    },
+    "37": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Not a level [priority:: urgent]",
+      "dates": {}
+    },
+    "38": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Ignored",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "39": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Ignored upper",
+      "dates": {}
+    },
+    "40": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Ignored without a value [id::]",
+      "dates": {}
+    },
+    "41": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Link date",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "42": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Link date in parentheses",
+      "dates": {
+        "scheduled": "2026-12-05"
+      }
+    },
+    "43": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Link date with an alias",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "44": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Link date spaced",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "45": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Link that is not a day [due:: 2026-02-30]",
+      "dates": {}
+    },
+    "46": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Link to a note [due:: Friday]",
+      "dates": {}
+    },
+    "47": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Bare field due:: 2026-12-05",
+      "dates": {}
+    },
+    "48": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Escaped [due:: 2026-12-05]",
+      "dates": {}
+    },
+    "49": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Escaped parenthesis (due:: 2026-12-05)",
+      "dates": {}
+    },
+    "50": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "In code [due:: 2026-12-05] stays",
+      "dates": {}
+    }
+  }
+}

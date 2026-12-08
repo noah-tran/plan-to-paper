@@ -1,0 +1,353 @@
+{
+  "formats": {
+    "tasksEmoji": true,
+    "inlineFields": true,
+    "dayPlanner": true
+  },
+  "lines": {
+    "5": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Pay rent",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "6": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Draft plan",
+      "dates": {
+        "scheduled": "2026-12-03",
+        "due": "2026-12-10"
+      }
+    },
+    "7": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Book trip",
+      "dates": {
+        "start": "2026-12-20",
+        "due": "2026-12-22"
+      }
+    },
+    "8": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Send invoice",
+      "dates": {
+        "done": "2026-12-04",
+        "due": "2026-12-04"
+      }
+    },
+    "9": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Log it",
+      "dates": {
+        "created": "2026-12-01",
+        "due": "2026-12-06"
+      }
+    },
+    "10": {
+      "status": "cancelled",
+      "statusChar": "-",
+      "text": "Skip the talk",
+      "dates": {
+        "cancelled": "2026-12-02"
+      }
+    },
+    "11": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Highest",
+      "dates": {
+        "due": "2026-12-07"
+      },
+      "priority": 3
+    },
+    "12": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "High",
+      "dates": {
+        "due": "2026-12-07"
+      },
+      "priority": 2
+    },
+    "13": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Medium",
+      "dates": {
+        "due": "2026-12-07"
+      },
+      "priority": 1
+    },
+    "14": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Low",
+      "dates": {
+        "due": "2026-12-07"
+      },
+      "priority": 0
+    },
+    "15": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Lowest",
+      "dates": {
+        "due": "2026-12-07"
+      },
+      "priority": 0
+    },
+    "16": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Priority first then date",
+      "dates": {
+        "due": "2026-12-08"
+      },
+      "priority": 2
+    },
+    "17": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Date first",
+      "dates": {
+        "due": "2026-12-08"
+      },
+      "priority": 2
+    },
+    "18": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Priority only",
+      "dates": {},
+      "priority": 3
+    },
+    "19": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water plants",
+      "dates": {
+        "due": "2026-12-09"
+      }
+    },
+    "20": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water plants",
+      "dates": {
+        "due": "2026-12-09"
+      }
+    },
+    "21": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Recurring only",
+      "dates": {}
+    },
+    "22": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "23": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water #garden",
+      "dates": {}
+    },
+    "24": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water Garden",
+      "dates": {}
+    },
+    "25": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water",
+      "dates": {},
+      "priority": 2
+    },
+    "26": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water. Then rest",
+      "dates": {}
+    },
+    "27": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water (outside)",
+      "dates": {}
+    },
+    "28": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Ship",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "29": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Bare id 🆔",
+      "dates": {}
+    },
+    "30": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Bare end 🏁 !",
+      "dates": {}
+    },
+    "31": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Finish 🏁 Finish the report",
+      "dates": {}
+    },
+    "32": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "🏁 Finish the report",
+      "dates": {}
+    },
+    "33": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "⛔ Do not sign the lease",
+      "dates": {}
+    },
+    "34": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "🆔 Renew passport",
+      "dates": {}
+    },
+    "35": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Plan the race 🏁 finish line",
+      "dates": {}
+    },
+    "36": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Done",
+      "dates": {}
+    },
+    "37": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Id first",
+      "dates": {},
+      "priority": 2
+    },
+    "38": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Id then tag #tag",
+      "dates": {}
+    },
+    "39": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Id then field",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "40": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Id then block id",
+      "dates": {}
+    },
+    "41": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Depends",
+      "dates": {}
+    },
+    "42": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Water",
+      "dates": {}
+    },
+    "43": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Twice",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "44": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Tight",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "45": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Wrapped (due) in words",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "46": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dated, then comma, then more",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "47": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Bare ✅ stays in the text",
+      "dates": {}
+    },
+    "48": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Leading words follow",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "49": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "A B",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "50": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Explain 📅 2026-12-05 syntax",
+      "dates": {}
+    },
+    "51": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Pin 📌 2026-12-05",
+      "dates": {}
+    }
+  }
+}

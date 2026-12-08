@@ -1,0 +1,51 @@
+# Emoji dates
+
+<!-- format tasksEmoji: date emoji, priority emoji, recurrence, ids -->
+
+- [ ] Pay rent 📅 2026-12-05
+- [ ] Draft plan ⏳ 2026-12-03 📅 2026-12-10
+- [ ] Book trip 🛫 2026-12-20 📅 2026-12-22
+- [x] Send invoice ✅ 2026-12-04 📅 2026-12-04
+- [ ] Log it ➕ 2026-12-01 📅 2026-12-06
+- [-] Skip the talk ❌ 2026-12-02
+- [ ] Highest 🔺 📅 2026-12-07
+- [ ] High ⏫ 📅 2026-12-07
+- [ ] Medium 🔼 📅 2026-12-07
+- [ ] Low 🔽 📅 2026-12-07
+- [ ] Lowest ⏬ 📅 2026-12-07
+- [ ] Priority first ⏫ then date 📅 2026-12-08
+- [ ] Date first 📅 2026-12-08 ⏫
+- [ ] Priority only 🔺
+- [ ] Water plants 🔁 every week 📅 2026-12-09
+- [ ] Water plants 📅 2026-12-09 🔁 every 2 days when done
+- [ ] Recurring only 🔁 every month
+- [ ] Water 🔁 every week [due:: 2026-12-05]
+- [ ] Water 🔁 every week #garden
+- [ ] Water 🔁 every week [[Garden]]
+- [ ] Water 🔁 every week, on Monday! ⏫
+- [ ] Water 🔁 every week. Then rest
+- [ ] Water 🔁 every week (outside) ^id
+- [ ] Ship 🆔 abc-123 ⛔ def_4, ghi5 🏁 delete 📅 2026-12-05
+- [ ] Bare id 🆔
+- [ ] Bare end 🏁 !
+- [ ] Finish 🏁 Finish the report
+- [ ] 🏁 Finish the report
+- [ ] ⛔ Do not sign the lease
+- [ ] 🆔 Renew passport
+- [ ] Plan the race 🏁 finish line
+- [ ] Done 🏁 DELETE
+- [ ] Id first 🆔 abc ⏫
+- [ ] Id then tag 🆔 abc #tag
+- [ ] Id then field 🆔 abc [due:: 2026-12-05]
+- [ ] Id then block id 🆔 abc ^blk
+- [ ] Depends 🆔 abc ⛔ x, y
+- [ ] Water 🔁 every day at 9:00
+- [ ] Twice 📅 2026-12-05 📅 2026-12-06
+- [ ] Tight 📅2026-12-05
+- [ ] Wrapped (due 📅 2026-12-05) in words
+- [ ] Dated, then comma 📅 2026-12-05, then more
+- [ ] Bare ✅ stays in the text
+- [ ] Leading 📅 2026-12-05 words follow
+- [ ] A  📅 2026-12-05  B
+- [ ] Explain `📅 2026-12-05` syntax
+- [ ] Pin 📌 2026-12-05

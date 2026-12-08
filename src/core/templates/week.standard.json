@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "week.standard",
+  "kind": "week",
+  "orientations": ["portrait", "landscape"],
+  "header": { "type": "header", "title": "{title}", "crumbs": ["month"] },
+  "columns": [{ "width": 1, "blocks": [{ "type": "weekRows", "direction": "rows" }] }]
+}

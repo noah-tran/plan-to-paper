@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "extra.lined",
+  "kind": "extra",
+  "orientations": ["portrait", "landscape"],
+  "header": { "type": "header", "title": "{title}", "crumbs": ["parent"] },
+  "columns": [{ "width": 1, "blocks": [{ "type": "lines", "fill": true, "spacing": 20 }] }]
+}

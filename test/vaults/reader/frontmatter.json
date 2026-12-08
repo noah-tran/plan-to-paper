@@ -1,0 +1,10 @@
+{
+  "Daily/2026-12-05.md": { "mood": "good" },
+  "People/Alice Example.md": { "birthday": "1990-12-07" },
+  "People/Leap Day Person.md": { "birthday": "2000-02-29", "anniversary": "2020-12-09" },
+  "Events/Dentist.md": { "date": "2026-12-05T09:30" },
+  "Events/Linked date.md": { "date": [["2026-12-08"]] },
+  "Events/Linked alias.md": { "date": [["2026-12-09|Wed"]] },
+  "Events/Zoned.md": { "date": "2026-12-10T23:30:00Z" },
+  "Projects/Launch.md": { "Due": "2026-12-11", "status": "active" }
+}

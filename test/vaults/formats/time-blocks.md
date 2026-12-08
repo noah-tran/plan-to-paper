@@ -1,0 +1,66 @@
+# Time blocks
+
+<!-- format dayPlanner: a time or a time range right after the checkbox, on a 24-hour or a 12-hour clock -->
+
+- [ ] 09:00 - 10:30 Planning
+- [ ] 9:00-10:00 Standup
+- [ ] 09:00 Call
+- [ ] 7:05 Early call
+- [ ] 09:00 – 10:30 En dash
+- [ ] 09:00 — 10:30 Em dash
+- [ ] 09:00 − 10:30 Minus sign
+- [ ] 09:00-10:30Glued
+- [ ] 14:00 - Dentist
+- [ ] 14:00 - 15:00 - Dentist
+- [x] 08:00 - 09:00 Gym
+- [-] 12:00 - 13:00 Lunch with Sam
+- [ ] 23:00 - 01:00 Overnight
+- [ ] 10:00 - 11:00
+- [ ] 10:00 - 11:00 No-break spaces
+- [ ] 09:00 - 10:30 Review 📅 2026-12-05 ⏫
+- [ ] 09:00 Review [due:: 2026-12-05T15:00]
+- [ ] 25:00 - 26:00 Nope
+- [ ] 09:00 - 10:75 Nope
+- [ ] 09:000 Nope
+- [ ] Call at 09:00 - 10:00 in the middle
+- [ ] 2026 plan
+- [ ] 9:00 pm Dinner
+- [ ] 09:00pm Glued suffix
+- [ ] 9:00 am Breakfast
+- [ ] 12:00 am Midnight
+- [ ] 12:30 AM Just after midnight
+- [ ] 12:00 pm Noon
+- [ ] 12:45 PM Lunch
+- [ ] 7:30 p.m. Dotted
+- [ ] 7:30 A.M. Dotted capitals
+- [ ] 7:30p.m. Dotted glued
+- [ ] 7:30 pm No-break space before the suffix
+- [ ] 9:00 - 10:30 pm Evening
+- [ ] 9:00 am - 10:30 am Morning
+- [ ] 9:00am-10:30pm Long day
+- [ ] 11:00 am - 1:00 pm Lunch break
+- [ ] 9:00 am - 10:30 Start only
+- [ ] 13:00 - 2:00 pm Afternoon
+- [ ] 12:00 - 1:00 am Past midnight
+- [ ] 9:00 pm - Dinner
+- [ ] 9:00 amazing plan
+- [ ] 9:00 a message
+- [ ] 13:00 pm Nope
+- [ ] 0:30 am Nope
+- [ ] 10:75 pm Nope
+- [ ] 9:00 - 13:00 pm Nope
+- [ ] 9:00 pmx Nope
+- [ ] 9:00 p.m Dinner
+- [ ] 9:00 a.m Breakfast
+- [ ] 9:00 a.mx Nope
+- [ ] 9:00 - 5:00 pm Workday
+- [ ] 11:30 - 12:30 pm Noon block
+- [ ] 11:00 - 1:00 pm Lunch window
+- [ ] 10:00 - 12:00 pm Before noon
+- [ ] 9:00 pm - 10:30 Dinner and dessert
+- [ ] 10:00 am - 2:00 Late morning
+- [ ] 11:00 - 12:30 am Late show
+- [ ] 9:00 - 10:30 pm Evening again
+- [ ] 12:00 - 1:00 am Past midnight again
+- [ ] 0:30 - 1:00 pm Odd range
+- [ ] 25:00 - 1:00 pm Nope

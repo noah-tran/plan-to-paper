@@ -1,0 +1,87 @@
+{
+  "formats": {
+    "tasksEmoji": true,
+    "inlineFields": true,
+    "dayPlanner": true
+  },
+  "lines": {
+    "5": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Review Plan",
+      "dates": {
+        "due": "2026-12-05",
+        "scheduled": "2026-12-04"
+      },
+      "time": "09:00",
+      "timeFrom": "block",
+      "end": "10:30",
+      "priority": 2
+    },
+    "6": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Files",
+      "dates": {
+        "due": "2026-12-05",
+        "scheduled": "2026-12-03"
+      },
+      "priority": 1
+    },
+    "7": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Both due",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "8": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Both due the other way",
+      "dates": {
+        "due": "2026-12-06"
+      }
+    },
+    "9": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Done",
+      "dates": {
+        "done": "2026-12-05"
+      },
+      "time": "08:00",
+      "timeFrom": "block"
+    },
+    "10": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Indented",
+      "dates": {
+        "due": "2026-12-05"
+      },
+      "priority": 3
+    },
+    "11": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Quoted 10:00 not first",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "12": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Dinner",
+      "dates": {
+        "due": "2026-12-05",
+        "scheduled": "2026-12-04"
+      },
+      "time": "18:30",
+      "timeFrom": "block",
+      "priority": 2
+    }
+  }
+}

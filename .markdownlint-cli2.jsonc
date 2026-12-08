@@ -1,0 +1,15 @@
+// Markdown lint settings for CI (DavidAnson/markdownlint-cli2-action).
+{
+  "config": {
+    "default": true,
+    // Paragraphs are one line or wrap near 120; tables and URLs are long by nature.
+    "MD013": false,
+    // The issue templates use inline HTML comments.
+    "MD033": false
+  },
+  "ignores": [
+    "**/node_modules/**",
+    // Fixture vaults: notes with lines that are broken on purpose and invisible characters.
+    "test/vaults/**"
+  ]
+}

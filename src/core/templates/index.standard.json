@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "index.standard",
+  "kind": "index",
+  "orientations": ["portrait", "landscape"],
+  "header": { "type": "header", "title": "{title}", "crumbs": [] },
+  "columns": [{ "width": 1, "blocks": [{ "type": "contents", "columns": 2 }] }]
+}

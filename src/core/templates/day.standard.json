@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "day.standard",
+  "kind": "day",
+  "orientations": ["portrait", "landscape"],
+  "header": { "type": "header", "title": "{weekdayLong}, {date}", "crumbs": ["week", "month"] },
+  "columns": [
+    {
+      "width": 0.5,
+      "blocks": [{ "type": "schedule", "startHour": "{settings.startHour}", "endHour": "{settings.endHour}", "allDayRows": 2 }]
+    },
+    {
+      "width": 0.5,
+      "blocks": [
+        { "type": "checklist", "title": "{t.priorities}", "rows": 3, "source": "items.priority" },
+        { "type": "checklist", "title": "{t.tasks}", "rows": 9, "source": "items.tasks" },
+        { "type": "textExcerpt", "title": "{t.notes}", "fill": true, "maxLines": 8 }
+      ]
+    }
+  ],
+  "footer": { "type": "dailyNoteLink" }
+}

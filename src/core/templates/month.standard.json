@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "month.standard",
+  "kind": "month",
+  "orientations": ["portrait", "landscape"],
+  "header": { "type": "header", "title": "{title}", "crumbs": ["index"] },
+  "columns": [{ "width": 1, "blocks": [{ "type": "monthGrid", "weekNumbers": true, "itemsPerCell": 4 }] }]
+}

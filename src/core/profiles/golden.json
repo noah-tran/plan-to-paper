@@ -1,0 +1,202 @@
+{
+  "a4/portrait/2026-W50": {
+    "pages": 10,
+    "links": 124,
+    "outline": 3
+  },
+  "a4/portrait/2026-12": {
+    "pages": 38,
+    "links": 514,
+    "outline": 7
+  },
+  "a4/portrait/2027": {
+    "pages": 431,
+    "links": 10935,
+    "outline": 66
+  },
+  "a4/portrait/2026-12 sunday-start": {
+    "pages": 38,
+    "links": 512,
+    "outline": 7
+  },
+  "a4/portrait/2026-W50 extras after each day": {
+    "pages": 17,
+    "links": 201,
+    "outline": 3
+  },
+  "a4/landscape/2026-W50": {
+    "pages": 10,
+    "links": 124,
+    "outline": 3
+  },
+  "a4/landscape/2026-12": {
+    "pages": 38,
+    "links": 514,
+    "outline": 7
+  },
+  "a4/landscape/2027": {
+    "pages": 431,
+    "links": 10935,
+    "outline": 66
+  },
+  "a4/landscape/2026-12 sunday-start": {
+    "pages": 38,
+    "links": 512,
+    "outline": 7
+  },
+  "a4/landscape/2026-W50 extras after each day": {
+    "pages": 17,
+    "links": 201,
+    "outline": 3
+  },
+  "a5/portrait/2026-W50": {
+    "pages": 10,
+    "links": 124,
+    "outline": 3
+  },
+  "a5/portrait/2026-12": {
+    "pages": 38,
+    "links": 514,
+    "outline": 7
+  },
+  "a5/portrait/2027": {
+    "pages": 431,
+    "links": 10935,
+    "outline": 66
+  },
+  "a5/portrait/2026-12 sunday-start": {
+    "pages": 38,
+    "links": 512,
+    "outline": 7
+  },
+  "a5/portrait/2026-W50 extras after each day": {
+    "pages": 17,
+    "links": 201,
+    "outline": 3
+  },
+  "a5/landscape/2026-W50": {
+    "pages": 10,
+    "links": 124,
+    "outline": 3
+  },
+  "a5/landscape/2026-12": {
+    "pages": 38,
+    "links": 514,
+    "outline": 7
+  },
+  "a5/landscape/2027": {
+    "pages": 431,
+    "links": 10935,
+    "outline": 66
+  },
+  "a5/landscape/2026-12 sunday-start": {
+    "pages": 38,
+    "links": 512,
+    "outline": 7
+  },
+  "a5/landscape/2026-W50 extras after each day": {
+    "pages": 17,
+    "links": 201,
+    "outline": 3
+  },
+  "letter/portrait/2026-W50": {
+    "pages": 10,
+    "links": 124,
+    "outline": 3
+  },
+  "letter/portrait/2026-12": {
+    "pages": 38,
+    "links": 514,
+    "outline": 7
+  },
+  "letter/portrait/2027": {
+    "pages": 431,
+    "links": 10935,
+    "outline": 66
+  },
+  "letter/portrait/2026-12 sunday-start": {
+    "pages": 38,
+    "links": 512,
+    "outline": 7
+  },
+  "letter/portrait/2026-W50 extras after each day": {
+    "pages": 17,
+    "links": 201,
+    "outline": 3
+  },
+  "letter/landscape/2026-W50": {
+    "pages": 10,
+    "links": 124,
+    "outline": 3
+  },
+  "letter/landscape/2026-12": {
+    "pages": 38,
+    "links": 514,
+    "outline": 7
+  },
+  "letter/landscape/2027": {
+    "pages": 431,
+    "links": 10935,
+    "outline": 66
+  },
+  "letter/landscape/2026-12 sunday-start": {
+    "pages": 38,
+    "links": 512,
+    "outline": 7
+  },
+  "letter/landscape/2026-W50 extras after each day": {
+    "pages": 17,
+    "links": 201,
+    "outline": 3
+  },
+  "eink-10in-3x4/portrait/2026-W50": {
+    "pages": 10,
+    "links": 124,
+    "outline": 3
+  },
+  "eink-10in-3x4/portrait/2026-12": {
+    "pages": 38,
+    "links": 514,
+    "outline": 7
+  },
+  "eink-10in-3x4/portrait/2027": {
+    "pages": 431,
+    "links": 10935,
+    "outline": 66
+  },
+  "eink-10in-3x4/portrait/2026-12 sunday-start": {
+    "pages": 38,
+    "links": 512,
+    "outline": 7
+  },
+  "eink-10in-3x4/portrait/2026-W50 extras after each day": {
+    "pages": 17,
+    "links": 201,
+    "outline": 3
+  },
+  "eink-10in-3x4/landscape/2026-W50": {
+    "pages": 10,
+    "links": 124,
+    "outline": 3
+  },
+  "eink-10in-3x4/landscape/2026-12": {
+    "pages": 38,
+    "links": 514,
+    "outline": 7
+  },
+  "eink-10in-3x4/landscape/2027": {
+    "pages": 431,
+    "links": 10935,
+    "outline": 66
+  },
+  "eink-10in-3x4/landscape/2026-12 sunday-start": {
+    "pages": 38,
+    "links": 512,
+    "outline": 7
+  },
+  "eink-10in-3x4/landscape/2026-W50 extras after each day": {
+    "pages": 17,
+    "links": 201,
+    "outline": 3
+  }
+}

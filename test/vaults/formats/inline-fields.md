@@ -1,0 +1,50 @@
+# Inline fields
+
+<!-- format inlineFields: [key:: value] and (key:: value) -->
+
+- [ ] Pay rent [due:: 2026-12-05]
+- [ ] Draft plan (scheduled:: 2026-12-06)
+- [ ] Trip [start:: 2026-12-20] (due:: 2026-12-22)
+- [x] Invoice [completion:: 2026-12-04]
+- [x] Report [done:: 2026-12-04] [created:: 2026-12-01]
+- [-] Talk [cancelled:: 2026-12-02]
+- [ ] Upper [DUE:: 2026-12-05] (Scheduled:: 2026-12-04)
+- [ ] Spaced [ due ::   2026-12-05  ]
+- [ ] Tight [due::2026-12-05]
+- [ ] No-break spaces [due:: 2026-12-05 ]
+- [ ] Meeting [due:: 2026-12-05T09:30]
+- [ ] Meeting [scheduled:: 2026-12-05T09:30:15.250]
+- [ ] Zone [due:: 2026-12-05T09:30:00Z]
+- [ ] Offset [due:: 2026-12-05T09:30+07:00]
+- [ ] Created time [created:: 2026-12-05T09:30]
+- [ ] Space separator [due:: 2026-12-05 14:00]
+- [ ] First time wins [start:: 2026-12-05T08:00] [due:: 2026-12-06T17:00]
+- [ ] Duplicate [due:: 2026-12-05] [due:: 2026-12-06T10:00]
+- [ ] Unknown key [owner:: sam] [due:: 2026-12-05]
+- [ ] Not a date [due:: tomorrow]
+- [ ] Mismatched [due:: 2026-12-05)
+- [ ] Wrong time [due:: 2026-12-05T25:00]
+- [ ] Wrong seconds [due:: 2026-12-05T09:30:60]
+- [ ] Link next to it [[Plan]] [due:: 2026-12-05]
+- [ ] Link in brackets [see](https://example.com/due) (due:: 2026-12-05)
+- [ ] Priority [priority:: high] [due:: 2026-12-05]
+- [ ] Highest (priority:: Highest)
+- [ ] Medium [priority:: medium]
+- [ ] Low [priority:: low]
+- [ ] Lowest [priority:: LOWEST]
+- [ ] Emoji first ⏫ [priority:: low]
+- [ ] Field first [priority:: low] ⏫
+- [ ] Not a level [priority:: urgent]
+- [ ] Ignored [repeat:: every week] [id:: abc] (dependsOn:: x,y) [onCompletion:: delete] [due:: 2026-12-05]
+- [ ] Ignored upper [REPEAT:: every 2 days] (OnCompletion:: keep)
+- [ ] Ignored without a value [id::]
+- [ ] Link date [due:: [[2026-12-05]]]
+- [ ] Link date in parentheses (scheduled:: [[2026-12-05]])
+- [ ] Link date with an alias [due:: [[2026-12-05|Sat]]]
+- [ ] Link date spaced [ due ::  [[2026-12-05]]  ]
+- [ ] Link that is not a day [due:: [[2026-02-30]]]
+- [ ] Link to a note [due:: [[Friday]]]
+- [ ] Bare field due:: 2026-12-05
+- [ ] Escaped \[due:: 2026-12-05]
+- [ ] Escaped parenthesis \(due:: 2026-12-05)
+- [ ] In code `[due:: 2026-12-05]` stays

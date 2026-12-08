@@ -1,0 +1,358 @@
+{
+  "settings": {
+    "dailyNotes": {
+      "folder": "Daily",
+      "dateFormat": "YYYY-MM-DD"
+    },
+    "prefill": {
+      "taskFormats": {
+        "tasksEmoji": true,
+        "inlineFields": true,
+        "dayPlanner": true
+      },
+      "dateProperties": [
+        "date",
+        "due",
+        "birthday",
+        "anniversary"
+      ],
+      "excerptHeading": "Notes",
+      "dailyNoteLink": true
+    }
+  },
+  "range": {
+    "start": "2026-12-05",
+    "end": "2026-12-11"
+  },
+  "unreadable": [
+    "Unreadable/Locked.md"
+  ],
+  "expected": {
+    "items": [
+      {
+        "date": "2026-12-05",
+        "kind": "task",
+        "text": "Undated open task in the daily note",
+        "done": false,
+        "source": {
+          "path": "Daily/2026-12-05.md",
+          "line": 8
+        },
+        "placedBy": "note"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "task",
+        "text": "Done undated task",
+        "done": true,
+        "source": {
+          "path": "Daily/2026-12-05.md",
+          "line": 9
+        },
+        "placedBy": "note"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "task",
+        "text": "In progress task",
+        "done": false,
+        "priority": 2,
+        "source": {
+          "path": "Daily/2026-12-05.md",
+          "line": 14
+        },
+        "placedBy": "note"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "task",
+        "text": "follow up on the idea",
+        "done": false,
+        "source": {
+          "path": "Daily/2026-12-05.md",
+          "line": 22
+        },
+        "placedBy": "note"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "task",
+        "text": "Inbox task for the weekend",
+        "done": false,
+        "source": {
+          "path": "Inbox.md",
+          "line": 1
+        },
+        "placedBy": "due"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "task",
+        "text": "Inbox task with a time",
+        "time": "08:00",
+        "done": false,
+        "source": {
+          "path": "Inbox.md",
+          "line": 2
+        },
+        "placedBy": "due",
+        "timeFrom": "due"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "task",
+        "text": "Standup with the Launch team",
+        "time": "09:30",
+        "end": "10:30",
+        "done": false,
+        "source": {
+          "path": "Daily/2026-12-05.md",
+          "line": 13
+        },
+        "placedBy": "note",
+        "timeFrom": "block"
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "event",
+        "text": "Dentist",
+        "time": "09:30",
+        "source": {
+          "path": "Events/Dentist.md"
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "task",
+        "text": "Carried over into the range",
+        "done": false,
+        "source": {
+          "path": "Daily/2026-11-30.md",
+          "line": 4
+        },
+        "placedBy": "scheduled"
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "task",
+        "text": "Plain task of the day",
+        "done": false,
+        "source": {
+          "path": "Daily/2026-12-06.md",
+          "line": 3
+        },
+        "placedBy": "note"
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "task",
+        "text": "Both",
+        "done": false,
+        "source": {
+          "path": "Projects/Launch.md",
+          "line": 10
+        },
+        "placedBy": "scheduled"
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "task",
+        "text": "Done with dates",
+        "done": true,
+        "source": {
+          "path": "Projects/Launch.md",
+          "line": 13
+        },
+        "placedBy": "due"
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "date",
+        "text": "Alice Example",
+        "source": {
+          "path": "People/Alice Example.md"
+        }
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "task",
+        "text": "Emoji due",
+        "done": false,
+        "priority": 1,
+        "source": {
+          "path": "Projects/Launch.md",
+          "line": 7
+        },
+        "placedBy": "due"
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "task",
+        "text": "Block task",
+        "time": "14:00",
+        "end": "15:00",
+        "done": false,
+        "source": {
+          "path": "Projects/Launch.md",
+          "line": 9
+        },
+        "placedBy": "scheduled",
+        "timeFrom": "block"
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "task",
+        "text": "Time from another date",
+        "time": "16:00",
+        "done": false,
+        "source": {
+          "path": "Projects/Launch.md",
+          "line": 12
+        },
+        "placedBy": "scheduled",
+        "timeFrom": "due"
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "task",
+        "text": "Carried to Tuesday",
+        "done": false,
+        "source": {
+          "path": "Daily/2026-12-06.md",
+          "line": 4
+        },
+        "placedBy": "scheduled"
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "task",
+        "text": "Task on Tuesday",
+        "done": false,
+        "source": {
+          "path": "Daily/2026-12-08.md",
+          "line": 3
+        },
+        "placedBy": "note"
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "date",
+        "text": "Linked date",
+        "source": {
+          "path": "Events/Linked date.md"
+        }
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "task",
+        "text": "Field scheduled and due",
+        "done": false,
+        "source": {
+          "path": "Projects/Launch.md",
+          "line": 8
+        },
+        "placedBy": "scheduled"
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "task",
+        "text": "Task in a note with broken frontmatter",
+        "done": false,
+        "source": {
+          "path": "Daily/2026-12-09.md",
+          "line": 10
+        },
+        "placedBy": "note"
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "date",
+        "text": "Linked alias",
+        "source": {
+          "path": "Events/Linked alias.md"
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "date",
+        "text": "Leap Day Person",
+        "source": {
+          "path": "People/Leap Day Person.md"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "date",
+        "text": "Zoned",
+        "source": {
+          "path": "Events/Zoned.md"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "task",
+        "text": "Task of a note with broken frontmatter",
+        "done": false,
+        "source": {
+          "path": "Notes/Broken frontmatter.md",
+          "line": 4
+        },
+        "placedBy": "due"
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "task",
+        "text": "Start only",
+        "done": false,
+        "source": {
+          "path": "Projects/Launch.md",
+          "line": 11
+        },
+        "placedBy": "start"
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "date",
+        "text": "Launch",
+        "source": {
+          "path": "Projects/Launch.md"
+        }
+      }
+    ],
+    "excerpts": {
+      "2026-12-05": "Went for a walk and read the plan.\n\n- idea one\n  - a nested idea\n\n## Not a heading\n\nDetails\n\nSub heading text stays in the excerpt.",
+      "2026-12-06": "First line of the notes.\nDeeper heading\nText under the deeper heading.",
+      "2026-12-07": "Everything below belongs to the notes.\n\nA section\n\nMore text.",
+      "2026-12-09": "Notes of a note whose properties are broken."
+    },
+    "dailyNotesInRange": 5,
+    "skipped": [
+      {
+        "path": "Daily/2026-12-09.md",
+        "reason": "frontmatter"
+      },
+      {
+        "path": "Notes/Broken frontmatter.md",
+        "reason": "frontmatter"
+      },
+      {
+        "path": "Unreadable/Locked.md",
+        "reason": "read-failed"
+      }
+    ],
+    "counts": {
+      "notes": 18,
+      "tasks": 20,
+      "events": 1,
+      "dates": 6,
+      "excerpts": 4,
+      "ignored": {
+        "cancelled": 2,
+        "empty": 2,
+        "undated": 2,
+        "outOfRange": 3,
+        "stale": 0
+      }
+    }
+  }
+}

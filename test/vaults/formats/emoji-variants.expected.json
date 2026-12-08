@@ -1,0 +1,178 @@
+{
+  "formats": {
+    "tasksEmoji": true,
+    "inlineFields": true,
+    "dayPlanner": true
+  },
+  "lines": {
+    "5": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Selector",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "6": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Selector scheduled",
+      "dates": {
+        "scheduled": "2026-12-05"
+      }
+    },
+    "7": {
+      "status": "done",
+      "statusChar": "x",
+      "text": "Selector done",
+      "dates": {
+        "done": "2026-12-05"
+      }
+    },
+    "8": {
+      "status": "cancelled",
+      "statusChar": "-",
+      "text": "Selector cancelled",
+      "dates": {
+        "cancelled": "2026-12-05"
+      }
+    },
+    "9": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Selector created",
+      "dates": {
+        "created": "2026-12-05"
+      }
+    },
+    "10": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Selector start",
+      "dates": {
+        "start": "2026-12-05"
+      }
+    },
+    "11": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Selector priority",
+      "dates": {
+        "due": "2026-12-05"
+      },
+      "priority": 2
+    },
+    "12": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "No-break space",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "13": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Narrow no-break space",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "14": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Selector and no-break space",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "15": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Several blanks",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "16": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Tab",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "17": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Ideographic space",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "18": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "No-break space before the emoji",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "19": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Spiral calendar",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "20": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Spiral calendar glued",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "21": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Spiral calendar without the selector",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "22": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Tear-off calendar",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "23": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Tear-off calendar glued",
+      "dates": {
+        "due": "2026-12-05"
+      }
+    },
+    "24": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Hourglass",
+      "dates": {
+        "scheduled": "2026-12-05"
+      }
+    },
+    "25": {
+      "status": "open",
+      "statusChar": " ",
+      "text": "Hourglass with the selector glued",
+      "dates": {
+        "scheduled": "2026-12-05"
+      }
+    }
+  }
+}
