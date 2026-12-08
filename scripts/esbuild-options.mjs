@@ -16,6 +16,17 @@ export const fontkitTrueTypeOnly = {
   },
 };
 
+// png-js imports fflate's async `unzlib`, whose worker (new Worker(URL.createObjectURL(new Blob(...)))) is then bundled.
+// Only png-js's "fflate" import goes to a synchronous stand-in; PDFKit and unicode-trie keep the real module.
+export const pngInflateWithoutWorker = {
+  name: "png-inflate-without-worker",
+  setup(build) {
+    build.onResolve({ filter: /^fflate$/ }, (args) =>
+      /[\\/]png-js[\\/]/.test(args.importer) ? { path: fromRoot("src/shims/png-inflate.ts") } : undefined,
+    );
+  },
+};
+
 /** @type {import("esbuild").BuildOptions} */
 export const browserBuild = {
   bundle: true,
@@ -25,7 +36,7 @@ export const browserBuild = {
   treeShaking: true,
   // `import font from "./x.ttf"` gives the file's bytes as a Uint8Array.
   loader: { ".ttf": "binary" },
-  plugins: [fontkitTrueTypeOnly],
+  plugins: [fontkitTrueTypeOnly, pngInflateWithoutWorker],
   define: {
     // PDFKit's browser build derives an internal lookup key from import.meta.url when it loads.
     // CommonJS output leaves import.meta empty, which would make the plugin fail on load.

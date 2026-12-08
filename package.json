@@ -29,6 +29,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
+    "fflate": "0.8.3",
     "fontkit": "3.0.0",
     "pdfkit": "0.21.0"
   }
