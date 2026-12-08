@@ -118,6 +118,20 @@ describe("createYield without a MessageChannel (the plain context of the bundle 
     expect(done).toHaveBeenCalledTimes(1);
   });
 
+  it("takes its timer from window, as Obsidian asks, and not from the bare global", async () => {
+    vi.stubGlobal("MessageChannel", undefined);
+    const windowTimer = vi.fn((callback: () => void, delay: number) => {
+      callback();
+      return delay;
+    });
+    vi.stubGlobal("window", { setTimeout: windowTimer, clearTimeout });
+    const bare = vi.spyOn(globalThis, "setTimeout");
+    await make().yieldNow();
+    expect(windowTimer).toHaveBeenCalledWith(expect.any(Function), 0);
+    expect(bare).not.toHaveBeenCalled();
+    bare.mockRestore();
+  });
+
   it("works one yield after the other, and close() has nothing to close", async () => {
     vi.stubGlobal("MessageChannel", undefined);
     const yielder = make();

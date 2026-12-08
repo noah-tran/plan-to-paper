@@ -144,7 +144,7 @@ export const DEFAULT_SLICE_FILES = 100;
 export const YEARLY_PROPERTIES: readonly string[] = ["birthday", "anniversary"];
 
 const pad = (n: number, width: number): string => String(n).padStart(width, "0");
-const defaultYield = (): Promise<void> => new Promise((resolve) => setTimeout(resolve, 0));
+const defaultYield = (): Promise<void> => new Promise((resolve) => window.setTimeout(resolve, 0));
 const defaultNow = (): number => performance.now();
 const compareText = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0);
 const errorMessage = (error: unknown): string => (error instanceof Error ? error.message : String(error));

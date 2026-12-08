@@ -128,6 +128,16 @@ describe("yielding", () => {
     expect(order.indexOf("timer")).toBeLessThan(order.indexOf("read 4"));
   });
 
+  it("takes the timer of the default yield from window, as Obsidian asks", async () => {
+    const windowTimer = vi.fn((callback: () => void, delay: number) => {
+      callback();
+      return delay;
+    });
+    vi.stubGlobal("window", { setTimeout: windowTimer, clearTimeout });
+    await readVault(fakeReaderVault(manyNotes(5)), WEEK, SETTINGS, { sliceFiles: 2 });
+    expect(windowTimer.mock.calls.filter(([, delay]) => delay === 0).length).toBeGreaterThanOrEqual(2);
+  });
+
   it("uses setTimeout of 0 when no yield function is given", async () => {
     const spy = vi.spyOn(globalThis, "setTimeout");
     try {

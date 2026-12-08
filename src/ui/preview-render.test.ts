@@ -2,7 +2,7 @@
 // pdf.js), what pdf.js is given, the thumbnails and their order, the clean-up, every way it stops (a cancel at each step, a part or pdf.js that is
 // missing, a canvas that cannot be drawn on), and, where the Node build of pdf.js has a canvas to draw on, the whole thing for real:
 // the real small PDF read with the real pdf.js and painted on a canvas whose pixels are looked at.
-import { describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import { request } from "../core/model/test/support";
 import type { PageKind, PlannerRequest } from "../core/model/types";
 import { testFonts } from "../pdf/test/support";
@@ -365,6 +365,9 @@ function inked(canvas: NapiCanvas): number {
 }
 
 describe.skipIf(napi === undefined)("with the real pdf.js and a real canvas", () => {
+  // pdf.js paints through `window.requestAnimationFrame` when it sees a `window`, and the stand-in of test/setup.ts has none: here Node has no window, as before.
+  beforeEach(() => vi.unstubAllGlobals());
+
   const realDeps = async (): Promise<PreviewRenderDeps> => {
     const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
     return {

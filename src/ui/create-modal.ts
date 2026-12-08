@@ -199,8 +199,8 @@ export class CreateModal extends Modal {
       this.preview = createPreviewController({
         render: (request, control) => previewInit.render(request, { ...control, createCanvas: () => doc.createElement("canvas") }),
         onChange: (state) => parts.show(state),
-        setTimer: (callback, ms) => setTimeout(callback, ms),
-        clearTimer: (timer) => clearTimeout(timer as ReturnType<typeof setTimeout>),
+        setTimer: (callback, ms) => window.setTimeout(callback, ms),
+        clearTimer: (timer) => window.clearTimeout(timer as number),
       });
     }
 

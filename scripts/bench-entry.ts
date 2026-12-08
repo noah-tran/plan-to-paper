@@ -21,6 +21,9 @@ import { readVault, type ReaderSettings, type ReadResult } from "../src/vault/re
 import { fakeReaderVault, type FakeNote } from "../src/vault/test/reader-support";
 import { createYield } from "../src/yield";
 
+// In Obsidian `window` is the global object, and the plugin takes its timers from it (`window.setTimeout`). Node has none.
+(globalThis as { window?: unknown }).window ??= globalThis;
+
 /** The work budget between two yields: the plugin's (`SLICE_MS` in src/generate.ts). */
 const SLICE_MS = 16;
 /** A fixed creation date: the bytes of a case are then the same on every run, on every machine. */

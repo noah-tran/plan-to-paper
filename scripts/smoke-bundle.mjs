@@ -347,6 +347,8 @@ const sandbox = {
 };
 sandbox.exports = sandbox.module.exports;
 vm.createContext(sandbox);
+// In Obsidian `window` is the global object, and the plugin takes its timers from it (`window.setTimeout`).
+vm.runInContext("globalThis.window = globalThis; globalThis.devicePixelRatio = 1;", sandbox);
 // Typed arrays made in this realm are not instances of the context's Uint8Array; give the plugin the context's own.
 const ContextUint8Array = vm.runInContext("Uint8Array", sandbox);
 const encoder = new TextEncoder();

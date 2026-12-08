@@ -43,7 +43,7 @@ export default class PlanToPaperPlugin extends Plugin implements SettingsHost {
   private readonly generator = new Generator();
   /** The PDF part, once it is loading or loaded (one import() for every run); forgotten when it failed, so that the next run tries again. */
   private pdfPart: Promise<PdfPart> | undefined;
-  private prefetch: ReturnType<typeof setTimeout> | undefined;
+  private prefetch: number | undefined;
   /** The progress controller of the run that is going (set when the run starts, cleared when it ends): `onunload` stops that run through it. */
   private activeRun: Pick<ProgressController, "cancel" | "end"> | undefined;
   /** Set by `onunload`: a dialog that was left open can still call back, and a plugin that is turned off must not start a run. */
@@ -64,7 +64,7 @@ export default class PlanToPaperPlugin extends Plugin implements SettingsHost {
 
   override onunload(): void {
     this.unloaded = true;
-    clearTimeout(this.prefetch);
+    window.clearTimeout(this.prefetch);
     // A run that is going must not outlive the plugin (a turned-off plugin must not open a window or write its file). Cancel first, then end:
     // `end()` makes `cancel()` a no-op. The run notices the flag at its next unit, ends as "cancelled" and writes nothing; a run that is
     // past its commit point is already writing and finishes (`cancel()` and `end()` do nothing then).
@@ -101,8 +101,8 @@ export default class PlanToPaperPlugin extends Plugin implements SettingsHost {
     const init = { state, usingDefaults, today: localDate(new Date()), weekStart: this.settings.calendar.weekStart, paths, linkEnabled: this.settings.prefill.dailyNoteLink };
     new CreateModal(this.app, init, (chosen, today) => this.createFromDialog(chosen, today), this.previewInit()).open();
     // The year is always made from the dialog: start loading the PDF part while the user chooses, so the run does not pay for it.
-    clearTimeout(this.prefetch);
-    this.prefetch = setTimeout(() => void this.loadPdfPart().catch(() => undefined), PREFETCH_DELAY_MS);
+    window.clearTimeout(this.prefetch);
+    this.prefetch = window.setTimeout(() => void this.loadPdfPart().catch(() => undefined), PREFETCH_DELAY_MS);
   }
 
   /**
@@ -183,8 +183,8 @@ export default class PlanToPaperPlugin extends Plugin implements SettingsHost {
     const yielder = createYield();
     const progress = createProgressController({
       now: () => performance.now(),
-      setTimer: (callback, ms) => setTimeout(callback, ms),
-      clearTimer: (timer) => clearTimeout(timer as ReturnType<typeof setTimeout>),
+      setTimer: (callback, ms) => window.setTimeout(callback, ms),
+      clearTimer: (timer) => window.clearTimeout(timer as number),
       openWindow: (onCancel) => openProgressWindow(this.app, onCancel),
     });
     this.activeRun = progress;
