@@ -1,0 +1,76 @@
+name: Release
+
+# Pushing a tag builds the plugin and drafts a GitHub release with main.js, manifest.json and styles.css.
+# The tag must equal the version in manifest.json, with no "v" (Obsidian's rule). The owner reads the draft and publishes it.
+# Follows https://docs.obsidian.md/plugins/releasing/github-actions
+
+on:
+  push:
+    tags: ["*"]
+
+permissions:
+  contents: write # create the release
+  id-token: write # sign the build provenance
+  attestations: write # store the build provenance
+
+jobs:
+  release:
+    name: Build and draft the release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check that the tag is the version in manifest.json
+        run: |
+          version="$(node -p 'require("./manifest.json").version')"
+          if [ "$GITHUB_REF_NAME" != "$version" ]; then
+            echo "The tag '$GITHUB_REF_NAME' is not the version '$version' in manifest.json (a tag has no 'v')." >&2
+            exit 1
+          fi
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: Bundle smoke test
+        run: npm run test:bundle
+
+      - name: Attest build provenance
+        uses: actions/attest@v4
+        with:
+          subject-path: |
+            main.js
+            manifest.json
+            styles.css
+
+      - name: Take the release notes from CHANGELOG.md
+        run: |
+          awk -v tag="$GITHUB_REF_NAME" 'index($0, "## [" tag "]") == 1 { found = 1; next } /^## \[/ { found = 0 } found' CHANGELOG.md > release-notes.md
+          if ! grep -q '[^[:space:]]' release-notes.md; then
+            echo "CHANGELOG.md has no section for $GITHUB_REF_NAME." >&2
+            exit 1
+          fi
+
+      - name: Create the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" main.js manifest.json styles.css \
+            --draft --title "$GITHUB_REF_NAME" --notes-file release-notes.md
