@@ -3,12 +3,11 @@
 An Obsidian plugin that generates hyperlinked PDF planners for printing and for e-ink pen tablets, optionally prefilled with
 tasks, events and notes from your vault. It runs fully locally and never changes your notes.
 
-**Desktop only: version 0.1.0 does not support phones or tablets.** The manifest sets `isDesktopOnly: true`, so Obsidian on a
+**Desktop only: phones and tablets are not supported.** The manifest sets `isDesktopOnly: true`, so Obsidian on a
 phone or tablet does not offer the plugin. The phone trial has not been run; phone support is to be decided before 1.0.0.
 
-**Status:** version **0.1.0**. It works, but it is not proven on every reader: what is tested by machine is listed under
+**Status:** an early version. It works, but it is not proven on every reader: what is tested by machine is listed under
 [Tested devices and readers](#tested-devices-and-readers), and the tests on real PDF readers and devices are still to be done.
-The plugin is not in the community list yet.
 
 ## What it does
 
@@ -31,17 +30,20 @@ The plugin is not in the community list yet.
 
 ## Install
 
-The plugin is not in the community list yet. Until it is, install it by hand:
+**From the community list:** in Obsidian, open Settings, Community plugins, Browse, search for Plan to Paper, install it and
+turn it on. This works once the plugin is listed there.
 
-1. Download `main.js`, `manifest.json` and `styles.css` from the plugin's release page (when a release exists), or build them
-   from this repository (see [Development](#development)).
+**By hand:**
+
+1. Download `main.js`, `manifest.json` and `styles.css` from the latest release on the
+   [releases page](https://github.com/noah-tran/plan-to-paper/releases/latest).
 2. Put the three files into `<your vault>/.obsidian/plugins/plan-to-paper/`. The folder name must be `plan-to-paper`.
 3. In Obsidian, open Settings, Community plugins, reload the list, and turn on Plan to Paper.
 
-When the plugin is in the community list, install it from Settings, Community plugins, Browse.
+You can also build the three files from this repository (see [Development](#development)).
 
 Obsidian 0.13.8 or newer is required (the lowest version that has every function the plugin uses, per the API typings; the
-plugin has not yet been run on a version that old). Version 0.1.0 is **desktop only**: phones and tablets are not supported
+plugin has not yet been run on a version that old). The plugin is **desktop only**: phones and tablets are not supported
 yet.
 
 ## Use
@@ -113,7 +115,7 @@ recorded (not gated) by a benchmark on the CI runner (`npm run bench`).
 | Reader or device | Status |
 |---|---|
 | Obsidian PDF viewer, desktop | not tested yet |
-| Obsidian on a phone or tablet | not tested yet; not supported in 0.1.0 (desktop only) |
+| Obsidian on a phone or tablet | not tested yet; not supported (desktop only) |
 | Adobe Acrobat Reader | not tested yet |
 | macOS Preview | not tested yet |
 | Kindle Scribe, copied by USB | not tested yet |
@@ -121,7 +123,7 @@ recorded (not gated) by a benchmark on the CI runner (`npm run bench`).
 | Other e-ink pen tablets and tablet note apps | not tested; not planned for the first release |
 
 The e-ink profile is sized for a 3:4 screen of 10 inches; the room that a device's own toolbar takes is a placeholder until it is
-measured on a device. The plugin is desktop only in 0.1.0 because the phone trial has not been run; whether a later version
+measured on a device. The plugin is desktop only because the phone trial has not been run; whether a later version
 supports phones is decided after that trial.
 
 ## Name
@@ -151,7 +153,7 @@ npm run dev       # esbuild watch mode, rebuilds main.js on every change
 npm test          # Vitest
 npm run lint      # ESLint on src and test
 npm run typecheck # tsc: product code without Node types, then the tests
-npm run build     # typecheck, production bundle to main.js, then check it has no Node built-ins
+npm run build     # typecheck, production bundle to main.js, then check it has no Node built-ins, workers or eval
 npm run test:bundle  # after a build: run main.js in a vm context without Node globals, read the PDF back
 npm run bench     # generation timing benchmark (recorded, not a gate)
 ```
@@ -161,13 +163,15 @@ To try the plugin in a dev vault, build it and put `main.js`, `manifest.json` an
 and run `npm run dev`, or copy the three files after each build. Then enable Plan to Paper under
 Settings, Community plugins. Use a throwaway vault, not your real one.
 
-See [CHANGELOG.md](CHANGELOG.md) for the release history.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the project rules and the release process, and [CHANGELOG.md](CHANGELOG.md) for the
+release history.
 
 ## Folder map
 
 ```text
 .
 ├── README.md                   # Project overview and folder map
+├── CONTRIBUTING.md             # Setup, commands, project rules, bug reports and the release process
 ├── CHANGELOG.md                # Release history (Keep a Changelog format)
 ├── LICENSE                     # MIT
 ├── package.json                # Scripts and dependencies (Node 22.13 or newer)
@@ -187,9 +191,10 @@ See [CHANGELOG.md](CHANGELOG.md) for the release history.
 ├── .github/
 │   ├── ISSUE_TEMPLATE/         # Bug report and feature request templates
 │   └── workflows/
-│       └── ci.yml              # Markdown lint and link check, then plugin lint, test, build, bundle smoke test and benchmark
+│       ├── ci.yml              # Markdown lint and link check, then plugin lint, test, build, bundle smoke test and benchmark
+│       └── release.yml         # On a tag: lint, test, build, build provenance, then a draft release
 ├── scripts/
-│   ├── check-bundle.mjs        # Fails the build if main.js needs Node built-ins
+│   ├── check-bundle.mjs        # Fails the build if main.js needs Node built-ins or has worker, eval or new Function code
 │   ├── check-lazy.mjs          # Fails the build if the PDF code is no longer loaded on first use
 │   ├── smoke-bundle.mjs        # Runs the built main.js without Node globals and reads its PDF back
 │   ├── bench.mjs               # Generation timing benchmark (recorded, not a gate)
