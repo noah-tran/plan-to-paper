@@ -3,7 +3,7 @@
 import { describe, expect, it } from "vitest";
 import { strings } from "./core/i18n";
 import { buildPlanner } from "./core/model/builder";
-import { request } from "./core/model/test-support";
+import { request } from "./core/model/test/support";
 import { getProfile, PROFILE_IDS } from "./core/profiles";
 import {
   dailyNotePath,

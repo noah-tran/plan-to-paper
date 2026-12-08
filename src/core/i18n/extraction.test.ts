@@ -3,12 +3,12 @@
 // sample items must extract exactly as drawn (cut with an ellipsis where they are cut), in portrait and in landscape.
 import { beforeAll, describe, expect, it } from "vitest";
 import { createPdfWriter } from "../../pdf/pdfkit-adapter";
-import { readPdf, testFonts, type ReadPdf } from "../../pdf/test-support";
+import { readPdf, testFonts, type ReadPdf } from "../../pdf/test/support";
 import { renderPlanner } from "../layout/planner";
-import { realFontRecorder } from "../layout/test-support";
+import { realFontRecorder } from "../layout/test/support";
 import { loadTemplateSet } from "../templates";
 import { buildPlanner } from "../model/builder";
-import { item, request } from "../model/test-support";
+import { item, request } from "../model/test/support";
 import type { PlannerItem, PlannerModel, PlannerRequest } from "../model/types";
 import { getProfile, type Orientation } from "../profiles";
 import { fixedLabels } from "./test-support";

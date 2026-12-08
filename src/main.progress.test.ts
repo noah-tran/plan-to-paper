@@ -7,7 +7,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Report, RunProgress } from "./generate";
 import type { CreateModalInit } from "./ui/create-modal";
-import type { TestVault } from "./vault/test-support";
+import type { TestVault } from "./vault/test/support";
 
 interface FakeWindow {
   onCancel: () => void;
@@ -92,7 +92,7 @@ vi.mock("./render/planner-pdf", () => ({
   },
 }));
 
-const { memoryVault, diffSnapshots } = await import("./vault/test-support");
+const { memoryVault, diffSnapshots } = await import("./vault/test/support");
 const { default: PlanToPaperPlugin } = await import("./main");
 
 async function load() {

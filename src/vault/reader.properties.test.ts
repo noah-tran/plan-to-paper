@@ -3,7 +3,7 @@
 import { describe, expect, it } from "vitest";
 import { DEFAULT_SETTINGS } from "../settings";
 import { inYear, readVault, type ReadItem, type ReaderSettings } from "./reader";
-import { fakeReaderVault, type FakeNote } from "./reader-test-support";
+import { fakeReaderVault, type FakeNote } from "./test/reader-support";
 
 const settingsWith = (dateProperties: string[]): ReaderSettings => ({
   dailyNotes: { folder: "Daily", dateFormat: "YYYY-MM-DD" },

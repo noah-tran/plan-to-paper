@@ -9,7 +9,7 @@ import type { Report } from "./generate";
 import type { FormState } from "./ui/create-form";
 import type { CreateModalInit } from "./ui/create-modal";
 import type { PlanToPaperSettings } from "./settings";
-import type { TestVault } from "./vault/test-support";
+import type { TestVault } from "./vault/test/support";
 
 const world = vi.hoisted(() => ({
   vault: undefined as unknown,
@@ -123,8 +123,8 @@ vi.mock("./render/planner-pdf", () => ({
 
 const { Plugin } = (await import("obsidian")) as unknown as { Plugin: { commands: { id: string; name: string; callback: () => unknown }[]; ribbon: { icon: string; title: string; callback: () => unknown }[] } };
 const { default: PlanToPaperPlugin } = await import("./main");
-const { memoryVault } = await import("./vault/test-support");
-const { fakeReaderVault } = await import("./vault/reader-test-support");
+const { memoryVault } = await import("./vault/test/support");
+const { fakeReaderVault } = await import("./vault/test/reader-support");
 const { DEFAULT_SETTINGS } = await import("./settings");
 
 type Loaded = InstanceType<typeof PlanToPaperPlugin> & { saveData: ReturnType<typeof vi.fn<(data: unknown) => Promise<void>>>; loadData: ReturnType<typeof vi.fn> };

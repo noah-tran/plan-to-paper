@@ -10,10 +10,10 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { renderPlanner } from "../layout/planner";
-import { RecordingWriter } from "../layout/test-support";
+import { RecordingWriter } from "../layout/test/support";
 import { buildPlanner } from "../model/builder";
 import { rangeFor, type WeekStart } from "../model/dates";
-import { request } from "../model/test-support";
+import { request } from "../model/test/support";
 import type { PlannerRequest } from "../model/types";
 import { getProfile, ORIENTATIONS, PROFILE_IDS } from ".";
 

@@ -88,7 +88,7 @@ export default defineConfig(
   },
   {
     files: ["src/core/**/*.ts", "src/pdf/**/*.ts", "src/render/**/*.ts", ...PURE_FILES],
-    ignores: ["src/**/*.test.ts", "src/**/test-support.ts"],
+    ignores: ["src/**/*.test.ts", "src/**/test-support.ts", "src/**/test/**"],
     rules: {
       // The core and the PDF writer run on mobile: no Obsidian API and no Node built-in (mobile has neither).
       "no-restricted-imports": [

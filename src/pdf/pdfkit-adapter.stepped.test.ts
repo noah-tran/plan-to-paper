@@ -5,7 +5,7 @@
 import PDFDocument from "pdfkit";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { createPdfWriter, internalsOf, type PdfKitTuning } from "./pdfkit-adapter";
-import { readPdf, testFonts } from "./test-support";
+import { readPdf, testFonts } from "./test/support";
 import type { PdfWriter, SaveProgress } from "./writer";
 
 const FIXED_DATE = new Date("2026-12-04T10:00:00Z");

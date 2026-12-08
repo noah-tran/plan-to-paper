@@ -12,7 +12,7 @@ import { createContext } from "./context";
 import { renderDayPage } from "./engine";
 import { TemplateError } from "./errors";
 import { parseTemplate } from "./spec";
-import { outside, page, RecordingWriter, realFontRecorder, settings, task, type Op } from "./test-support";
+import { outside, page, RecordingWriter, realFontRecorder, settings, task, type Op } from "./test/support";
 import { EVENT_LINE_HEIGHT, GREY, INK } from "./theme";
 import type { Box, LayoutItem } from "./types";
 

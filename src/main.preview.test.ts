@@ -93,7 +93,7 @@ const previewModule = () => {
   };
 };
 
-const { memoryVault } = await import("./vault/test-support");
+const { memoryVault } = await import("./vault/test/support");
 
 async function load(data: unknown = null) {
   world.data = data;

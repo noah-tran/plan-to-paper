@@ -4,13 +4,13 @@
 // After the commit a cancel is too late: the file is written. The real reader and drawing are in generate.control.integration.test.ts.
 import { describe, expect, it, vi } from "vitest";
 import { CancelledError } from "./core/pace";
-import { request } from "./core/model/test-support";
+import { request } from "./core/model/test/support";
 import type { PlannerContent, PlannerRequest } from "./core/model/types";
 import { Generator, reportOf, SLICE_MS, type GenerateDeps, type ReadHooks, type Rendered, type RunControl, type RunProgress } from "./generate";
 import type { RenderStep } from "./render/planner-pdf";
 import type { OutputSettings } from "./vault/output";
 import type { ReadResult } from "./vault/reader";
-import { diffSnapshots, memoryVault, type TestVault } from "./vault/test-support";
+import { diffSnapshots, memoryVault, type TestVault } from "./vault/test/support";
 
 const WEEK = request({ range: { start: "2026-12-07", end: "2026-12-13" } });
 const PREFILLED = request({ range: { start: "2026-12-07", end: "2026-12-13" }, mode: "prefilled" });

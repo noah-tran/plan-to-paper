@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { strings } from "../core/i18n";
 import { exactArrayBuffer, OutputError, planOutput, resolveConflict, writeOutput, type OutputPlan, type OutputTarget } from "./output";
 import type { OutputValues } from "./output-path";
-import { memoryVault, recording } from "./test-support";
+import { memoryVault, recording } from "./test/support";
 
 const text = strings();
 const values: OutputValues = { start: "2027-01-01", end: "2027-12-31", profile: "a5", orientation: "portrait", kind: "year" };

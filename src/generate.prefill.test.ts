@@ -4,11 +4,11 @@
 // Against the in-memory vault and stand-ins for the reader and the drawing: the integration test next to this file runs the real ones.
 import { describe, expect, it, vi } from "vitest";
 import { codePointText, Generator, MAX_LISTED_CODE_POINTS, reportOf, type GenerateDeps, type GenerateOutcome, type Rendered } from "./generate";
-import { request } from "./core/model/test-support";
+import { request } from "./core/model/test/support";
 import type { PlannerContent, PlannerRequest } from "./core/model/types";
 import type { ConflictChoice, OutputSettings } from "./vault/output";
 import type { ReadItem, ReadResult, SkippedNote } from "./vault/reader";
-import { memoryVault, type TestVault } from "./vault/test-support";
+import { memoryVault, type TestVault } from "./vault/test/support";
 
 const WEEK = request({ range: { start: "2026-12-07", end: "2026-12-13" }, mode: "prefilled" });
 const OUTPUT: OutputSettings = { folder: "Planners", fileNamePattern: "planner-{start}_{end}-{profile}" };

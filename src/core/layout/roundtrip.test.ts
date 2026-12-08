@@ -2,11 +2,11 @@
 // extract as drawn, and every link must land where it was written for.
 import { beforeAll, describe, expect, it } from "vitest";
 import { createPdfWriter } from "../../pdf/pdfkit-adapter";
-import { readPdf, testFonts, type ReadLink, type ReadPage } from "../../pdf/test-support";
+import { readPdf, testFonts, type ReadLink, type ReadPage } from "../../pdf/test/support";
 import { contentBox, PROFILES, type PageProfile } from "../profiles";
 import { loadTemplate } from "../templates";
 import { renderDayPage } from "./engine";
-import { page, settings, task } from "./test-support";
+import { page, settings, task } from "./test/support";
 import type { LayoutItem } from "./types";
 
 const EXPECTED_URI = "obsidian://open?vault=Test%20Vault&file=Daily%2F2026-12-04.md";

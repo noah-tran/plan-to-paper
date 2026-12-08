@@ -1,6 +1,6 @@
 // The wrapping of the excerpt of a daily note: widths, hard breaks, indent as an offset, gaps, the cut with an ellipsis.
 import { describe, expect, it } from "vitest";
-import { realFontRecorder, RecordingWriter } from "./test-support";
+import { realFontRecorder, RecordingWriter } from "./test/support";
 import { ITEM_TEXT } from "./theme";
 import { INDENT_STEP, wrapText, type WrappedLine } from "./wrap";
 

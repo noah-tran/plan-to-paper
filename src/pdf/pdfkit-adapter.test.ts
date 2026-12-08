@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { createPdfWriter } from "./pdfkit-adapter";
-import { pageContents, readPdf, testFonts } from "./test-support";
+import { pageContents, readPdf, testFonts } from "./test/support";
 import type { PageSize, PdfWriter, TextStyle } from "./writer";
 
 const A5: PageSize = { width: 419.5, height: 595.3 };

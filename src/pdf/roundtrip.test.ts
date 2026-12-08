@@ -2,7 +2,7 @@
 // Obsidian's PDF viewer. Text must extract exactly and every link must land on the page it was written for.
 import { beforeAll, describe, expect, it } from "vitest";
 import { createPdfWriter } from "./pdfkit-adapter";
-import { CAP_HEIGHT_EM, readPdf, testFonts, type ReadPdf } from "./test-support";
+import { CAP_HEIGHT_EM, readPdf, testFonts, type ReadPdf } from "./test/support";
 import type { PageSize, TextStyle } from "./writer";
 
 const PORTRAIT: PageSize = { width: 419.5, height: 595.3 };

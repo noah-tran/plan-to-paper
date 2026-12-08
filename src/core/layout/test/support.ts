@@ -1,9 +1,9 @@
 // Helpers for the layout tests only (tsconfig.json leaves this file out of the product build).
 // A PdfWriter that records what it is asked to draw, so tests can check where everything went.
-import { createPdfWriter } from "../../pdf/pdfkit-adapter";
-import { testFonts } from "../../pdf/test-support";
-import type { PageSize, PdfWriter, RectStyle, TextStyle } from "../../pdf/writer";
-import type { Box, DayPageInput, LayoutItem, LayoutSettings } from "./types";
+import { createPdfWriter } from "../../../pdf/pdfkit-adapter";
+import { testFonts } from "../../../pdf/test/support";
+import type { PageSize, PdfWriter, RectStyle, TextStyle } from "../../../pdf/writer";
+import type { Box, DayPageInput, LayoutItem, LayoutSettings } from "../types";
 
 export type Op =
   | { kind: "text"; text: string; x: number; y: number; size: number; width: number }

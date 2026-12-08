@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from "vitest";
 import { PlannerError } from "../core/model/errors";
 import { DEFAULT_SETTINGS } from "../settings";
 import { compareItems, readVault, type ReadItem, type ReaderSettings, type ReaderVault } from "./reader";
-import { fakeReaderVault, type FakeNote } from "./reader-test-support";
+import { fakeReaderVault, type FakeNote } from "./test/reader-support";
 
 const SETTINGS: ReaderSettings = {
   dailyNotes: { folder: "Daily", dateFormat: "YYYY-MM-DD" },

@@ -6,7 +6,7 @@ import { createHash } from "node:crypto";
 import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import type { EntryInfo, OutputVault } from "./output";
+import type { EntryInfo, OutputVault } from "../output";
 
 export interface SnapshotEntry {
   readonly kind: "file" | "folder";

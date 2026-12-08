@@ -3,7 +3,7 @@
 // new drawing for a change that shows nothing, a close that stops everything, and every failure (a throw, a rejection, no answer in time)
 // turned into a hidden strip with a note that stays until the preview is switched off and on. Fake timers and a drawing that the test settles.
 import { describe, expect, it } from "vitest";
-import { request } from "../core/model/test-support";
+import { request } from "../core/model/test/support";
 import type { PageKind, PlannerRequest } from "../core/model/types";
 import { createPreviewController, PREVIEW_DEBOUNCE_MS, PREVIEW_TIMEOUT_MS, type PreviewControl, type PreviewState, type PreviewThumb } from "./preview";
 

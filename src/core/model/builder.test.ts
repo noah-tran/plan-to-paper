@@ -3,7 +3,7 @@ import { buildPlanner, checkLinks, MAX_EXTRA_PAGES } from "./builder";
 import { rangeFor } from "./dates";
 import { PlannerError } from "./errors";
 import type { PlannerModel, PlannerPage } from "./types";
-import { countByKind, item, keys, linkKeys, page, request } from "./test-support";
+import { countByKind, item, keys, linkKeys, page, request } from "./test/support";
 
 const year2027 = buildPlanner(request());
 const sundayYear = buildPlanner(request({ weekStart: 0 }));

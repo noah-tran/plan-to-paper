@@ -1,7 +1,7 @@
 // Tests of the test helpers: a helper that silently misses data would make the real tests pass for the wrong reason.
 import { describe, expect, it } from "vitest";
 import { createPdfWriter } from "./pdfkit-adapter";
-import { contentStreams, pageContents, testFonts } from "./test-support";
+import { contentStreams, pageContents, testFonts } from "./test/support";
 
 const SIZE = { width: 200, height: 200 };
 

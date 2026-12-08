@@ -8,12 +8,12 @@
 // that the user keeps ("Keep both") left alone too.
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it } from "vitest";
-import { request } from "./core/model/test-support";
+import { request } from "./core/model/test/support";
 import { Generator, reportOf, type GenerateDeps } from "./generate";
 import { renderPlannerPdf } from "./render/planner-pdf";
-import { readPdf, testFonts } from "./pdf/test-support";
+import { readPdf, testFonts } from "./pdf/test/support";
 import { readVault, type ReaderSettings } from "./vault/reader";
-import { diffSnapshots, directoryVault, memoryVault, type TestVault } from "./vault/test-support";
+import { diffSnapshots, directoryVault, memoryVault, type TestVault } from "./vault/test/support";
 import { readFixtureFrontmatter, readerVaultOver, seedFixture } from "../test/support/reader-fixture";
 
 const READER_DIR = new URL("../test/vaults/reader/", import.meta.url);

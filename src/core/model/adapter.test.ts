@@ -3,13 +3,13 @@
 import { describe, expect, it } from "vitest";
 import { renderDayPage } from "../layout/engine";
 import { renderPlanner } from "../layout/planner";
-import { RecordingWriter } from "../layout/test-support";
+import { RecordingWriter } from "../layout/test/support";
 import { PROFILES } from "../profiles";
 import { loadTemplate } from "../templates";
 import { toDayPageInput, toLayoutSettings, toPageInput } from "./adapter";
 import { buildPlanner } from "./builder";
 import { PlannerError } from "./errors";
-import { item, page, request } from "./test-support";
+import { item, page, request } from "./test/support";
 
 const template = loadTemplate("day.standard");
 

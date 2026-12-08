@@ -2,11 +2,11 @@
 // draws exactly what the synchronous renderPlanner draws.
 import { describe, expect, it } from "vitest";
 import { buildPlanner } from "../model/builder";
-import { request } from "../model/test-support";
+import { request } from "../model/test/support";
 import { getProfile } from "../profiles";
 import { loadTemplateSet } from "../templates";
 import { drawPlannerPages, renderPlanner } from "./planner";
-import { RecordingWriter, settings } from "./test-support";
+import { RecordingWriter, settings } from "./test/support";
 
 const model = buildPlanner(request({ range: { start: "2026-12-07", end: "2026-12-20" }, extraPages: { kind: "lined", after: "week", count: 1 } }));
 const profile = getProfile("a5");

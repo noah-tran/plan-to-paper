@@ -3,11 +3,11 @@
 // The year is the ISO week-year (of the Monday, for a Sunday week), not the calendar year of the first day.
 import { describe, expect, it } from "vitest";
 import { tabsFor } from "../layout/blocks/navTabs";
-import { RecordingWriter } from "../layout/test-support";
+import { RecordingWriter } from "../layout/test/support";
 import { renderPlanner } from "../layout/planner";
 import { toPageInput } from "../model/adapter";
 import { buildPlanner } from "../model/builder";
-import { request } from "../model/test-support";
+import { request } from "../model/test/support";
 import type { PlannerLink } from "../model/types";
 import { getProfile } from "../profiles";
 import { strings } from ".";

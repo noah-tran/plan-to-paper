@@ -73,7 +73,7 @@ const drawingModule = () => {
   };
 };
 
-const { memoryVault } = await import("./vault/test-support");
+const { memoryVault } = await import("./vault/test/support");
 
 /** A fresh plugin over fresh modules: the factories of the stand-ins above run again for it, so the counters are per test. */
 async function load() {

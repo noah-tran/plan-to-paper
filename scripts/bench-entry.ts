@@ -18,7 +18,7 @@ import type { PlannerContent, PlannerItem, PlannerRequest } from "../src/core/mo
 import type { RenderStep } from "../src/render/planner-pdf";
 import { plannerContentOf } from "../src/vault/placement";
 import { readVault, type ReaderSettings, type ReadResult } from "../src/vault/reader";
-import { fakeReaderVault, type FakeNote } from "../src/vault/reader-test-support";
+import { fakeReaderVault, type FakeNote } from "../src/vault/test/reader-support";
 import { createYield } from "../src/yield";
 
 /** The work budget between two yields: the plugin's (`SLICE_MS` in src/generate.ts). */

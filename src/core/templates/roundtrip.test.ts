@@ -2,11 +2,11 @@
 // lands, the outline, and where the tabs and the toolbar reservation are in the file.
 import { beforeAll, describe, expect, it } from "vitest";
 import { createPdfWriter } from "../../pdf/pdfkit-adapter";
-import { readPdf, testFonts, type ReadLink, type ReadPdf } from "../../pdf/test-support";
+import { readPdf, testFonts, type ReadLink, type ReadPdf } from "../../pdf/test/support";
 import { renderPlanner } from "../layout/planner";
-import { RecordingWriter } from "../layout/test-support";
+import { RecordingWriter } from "../layout/test/support";
 import { buildPlanner } from "../model/builder";
-import { item, request } from "../model/test-support";
+import { item, request } from "../model/test/support";
 import type { PlannerItem, PlannerModel, PlannerRequest } from "../model/types";
 import { contentBox, mirrorProfile, navigationBox, PROFILES, toolbarBox, type PageProfile } from "../profiles";
 

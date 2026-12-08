@@ -5,12 +5,12 @@
 // commit is ignored. The same for a blank run over the same vault.
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it } from "vitest";
-import { request } from "./core/model/test-support";
+import { request } from "./core/model/test/support";
 import { Generator, reportOf, type GenerateDeps, type RunControl, type RunProgress } from "./generate";
-import { readPdf, testFonts } from "./pdf/test-support";
+import { readPdf, testFonts } from "./pdf/test/support";
 import { renderPlannerPdf, type RenderStep } from "./render/planner-pdf";
 import { readVault, type ReaderSettings } from "./vault/reader";
-import { diffSnapshots, directoryVault, memoryVault, type TestVault } from "./vault/test-support";
+import { diffSnapshots, directoryVault, memoryVault, type TestVault } from "./vault/test/support";
 import { readFixtureFrontmatter, readerVaultOver, seedFixture } from "../test/support/reader-fixture";
 
 const READER_DIR = new URL("../test/vaults/reader/", import.meta.url);

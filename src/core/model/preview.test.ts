@@ -5,7 +5,7 @@ import { buildPlanner } from "./builder";
 import { addDays, rangeFor, type DateRange, type WeekStart } from "./dates";
 import { PlannerError } from "./errors";
 import { PREVIEW_KINDS, previewKey, previewKinds, previewPages, previewRequest } from "./preview";
-import { request } from "./test-support";
+import { request } from "./test/support";
 import type { PlannerRequest } from "./types";
 import { EXTRA_KINDS } from "./types";
 

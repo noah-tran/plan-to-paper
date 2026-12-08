@@ -6,17 +6,17 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { renderPlanner } from "../src/core/layout/planner";
-import { RecordingWriter, type Measure, type Op } from "../src/core/layout/test-support";
+import { RecordingWriter, type Measure, type Op } from "../src/core/layout/test/support";
 import { strings } from "../src/core/i18n";
 import { buildPlanner } from "../src/core/model/builder";
 import { slotOf } from "../src/core/model/place";
-import { request } from "../src/core/model/test-support";
+import { request } from "../src/core/model/test/support";
 import type { PlannerItem, PlannerModel, PlannerPage, PlannerRequest } from "../src/core/model/types";
 import { contentBox, getProfile, type Orientation } from "../src/core/profiles";
 import { DEFAULT_SETTINGS } from "../src/settings";
 import { plannerContentOf } from "../src/vault/placement";
 import { readVault, type ReadItem, type ReaderSettings, type ReadResult } from "../src/vault/reader";
-import { fakeReaderVault } from "../src/vault/reader-test-support";
+import { fakeReaderVault } from "../src/vault/test/reader-support";
 import { readFixtureNotes, readFixtureVault } from "./support/reader-fixture";
 
 const FORMATS_DIR = new URL("./vaults/formats/", import.meta.url);

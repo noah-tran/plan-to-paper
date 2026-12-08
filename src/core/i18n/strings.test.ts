@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { createContext, resolveText } from "../layout/context";
 import { parseTemplate } from "../layout/spec";
 import { unknownPlaceholders } from "../layout/text";
-import { RecordingWriter, page, settings } from "../layout/test-support";
+import { RecordingWriter, page, settings } from "../layout/test/support";
 import { LABEL_KEYS, LOCALES, PATTERN_KEYS, PATTERN_PARAMS, strings, UI_KEYS, UI_PARAMS, type StringTable } from ".";
 import { en } from "./en";
 

@@ -3,9 +3,9 @@
 // missing, a canvas that cannot be drawn on), and, where the Node build of pdf.js has a canvas to draw on, the whole thing for real:
 // the real small PDF read with the real pdf.js and painted on a canvas whose pixels are looked at.
 import { describe, expect, it } from "vitest";
-import { request } from "../core/model/test-support";
+import { request } from "../core/model/test/support";
 import type { PageKind, PlannerRequest } from "../core/model/types";
-import { testFonts } from "../pdf/test-support";
+import { testFonts } from "../pdf/test/support";
 import type { PreviewPdf } from "../render/preview-pdf";
 import { renderPreviewPdf } from "../render/preview-pdf";
 import { createYield } from "../yield";

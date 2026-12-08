@@ -3,11 +3,11 @@
 // produces is the business of the PDF tests, and the bundle smoke test runs the real thing end to end.
 import { describe, expect, it, vi } from "vitest";
 import { failureMessage, Generator, reportOf, type GenerateDeps, type Rendered } from "./generate";
-import { request } from "./core/model/test-support";
+import { request } from "./core/model/test/support";
 import type { PlannerRequest } from "./core/model/types";
 import type { ConflictChoice, OutputSettings } from "./vault/output";
 import type { OverwriteInfo } from "./ui/overwrite-text";
-import { memoryVault, recording, type TestVault } from "./vault/test-support";
+import { memoryVault, recording, type TestVault } from "./vault/test/support";
 
 const WEEK = request({ range: { start: "2026-12-07", end: "2026-12-13" } });
 const OUTPUT: OutputSettings = { folder: "Planners", fileNamePattern: "planner-{start}_{end}-{profile}" };

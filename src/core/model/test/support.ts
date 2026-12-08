@@ -1,5 +1,5 @@
 // Helpers for the model tests only (tsconfig.json leaves this file out of the product build).
-import type { PlannerItem, PlannerModel, PlannerPage, PlannerRequest } from "./types";
+import type { PlannerItem, PlannerModel, PlannerPage, PlannerRequest } from "../types";
 
 export const request = (overrides: Partial<PlannerRequest> = {}): PlannerRequest => ({
   range: { start: "2027-01-01", end: "2027-12-31" },

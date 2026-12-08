@@ -5,7 +5,7 @@
 //                     section of a "---" block, the headings (with "#" marks, and with an underline), and the list items with their
 //                     task character, none of them inside a fenced code block. The parsed frontmatter is not made here (no YAML
 //                     parser is a dependency): the test gives it, as Obsidian would, or leaves it out for a block that is not valid YAML.
-import type { ReaderFile, ReaderMetadata, ReaderVault } from "./reader";
+import type { ReaderFile, ReaderMetadata, ReaderVault } from "../reader";
 
 export interface FakeNote {
   readonly content: string;

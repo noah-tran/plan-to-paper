@@ -1,11 +1,11 @@
 // The sample planners of the PDF check: fixed requests, fixed vault items and a fixed
 // creation date, drawn through the real PDFKit adapter and read back with pdf.js. Test code only: it uses Node APIs.
 import { createPdfWriter } from "../../src/pdf/pdfkit-adapter";
-import { readPdf, testFonts, type ReadPdf } from "../../src/pdf/test-support";
+import { readPdf, testFonts, type ReadPdf } from "../../src/pdf/test/support";
 import { renderPlanner } from "../../src/core/layout/planner";
 import { buildPlanner } from "../../src/core/model/builder";
 import { addDays, rangeFor, type WeekStart } from "../../src/core/model/dates";
-import { item, request } from "../../src/core/model/test-support";
+import { item, request } from "../../src/core/model/test/support";
 import type { ISODate, PlannerItem, PlannerModel, PlannerRequest } from "../../src/core/model/types";
 import { getProfile, type Orientation } from "../../src/core/profiles";
 

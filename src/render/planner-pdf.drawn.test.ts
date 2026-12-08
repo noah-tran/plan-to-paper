@@ -4,8 +4,8 @@
 // vi.mock is file-wide.
 import { describe, expect, it, vi } from "vitest";
 import { createPacer } from "../core/pace";
-import { request } from "../core/model/test-support";
-import { testFonts } from "../pdf/test-support";
+import { request } from "../core/model/test/support";
+import { testFonts } from "../pdf/test/support";
 import { renderPlannerPdf, type RenderStep } from "./planner-pdf";
 
 const drawn = vi.hoisted(() => ({ count: 0, onPage: undefined as (() => void) | undefined }));

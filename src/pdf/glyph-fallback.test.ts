@@ -1,7 +1,7 @@
 import { create as openFont } from "fontkit";
 import { describe, expect, it } from "vitest";
 import { sanitize, toCodePoints } from "./glyph-fallback";
-import { testFonts } from "./test-support";
+import { testFonts } from "./test/support";
 
 const font = openFont(testFonts()["regular"] as Uint8Array);
 const hasGlyph = (cp: number): boolean => font.hasGlyphForCodePoint(cp);

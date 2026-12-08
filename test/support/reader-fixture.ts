@@ -3,11 +3,11 @@
 // a file `frontmatter.json` in the folder gives it, by note path, as Obsidian's cache would hold it; a note that is not in it has none.
 //
 // For the no-other-writes test (src/generate.prefill.integration.test.ts) the same fixture is also seeded into a `TestVault` (the
-// in-memory vault or a real directory of src/vault/test-support.ts) and read back from there: `seedFixture` and `readerVaultOver`.
+// in-memory vault or a real directory of src/vault/test/support.ts) and read back from there: `seedFixture` and `readerVaultOver`.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import type { ReaderFile } from "../../src/vault/reader";
-import { cacheOf, fakeReaderVault, type FakeNote, type FakeReaderOptions, type FakeReaderVault } from "../../src/vault/reader-test-support";
-import type { TestVault } from "../../src/vault/test-support";
+import { cacheOf, fakeReaderVault, type FakeNote, type FakeReaderOptions, type FakeReaderVault } from "../../src/vault/test/reader-support";
+import type { TestVault } from "../../src/vault/test/support";
 
 /** The parsed frontmatter of the notes of a fixture, by note path, from its `frontmatter.json` (none: no note has any). */
 export function readFixtureFrontmatter(dir: URL): Record<string, Record<string, unknown>> {

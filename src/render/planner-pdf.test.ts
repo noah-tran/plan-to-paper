@@ -2,10 +2,10 @@
 // the model has, in the model's order, every link lands on its page, and the title says the range.
 import { describe, expect, it } from "vitest";
 import { buildPlanner } from "../core/model/builder";
-import { request } from "../core/model/test-support";
+import { request } from "../core/model/test/support";
 import type { PlannerContent } from "../core/model/types";
 import { renderPlannerPdf } from "./planner-pdf";
-import { readPdf, testFonts } from "../pdf/test-support";
+import { readPdf, testFonts } from "../pdf/test/support";
 
 const NOW = new Date("2026-12-04T10:00:00Z");
 

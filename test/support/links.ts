@@ -2,7 +2,7 @@
 // the golden form that is checked in (page keys and link lists, never bytes).
 import { createHash } from "node:crypto";
 import type { PlannerModel } from "../../src/core/model/types";
-import type { ReadPdf } from "../../src/pdf/test-support";
+import type { ReadPdf } from "../../src/pdf/test/support";
 import { dailyNoteUri } from "./cases";
 
 /** One link as a line of text: its alternative text and where it goes, a page key or a URI. */

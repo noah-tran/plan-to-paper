@@ -4,12 +4,12 @@
 import { describe, expect, it } from "vitest";
 import { drawPlannerPages } from "../core/layout/planner";
 import { buildPlanner } from "../core/model/builder";
-import { request } from "../core/model/test-support";
+import { request } from "../core/model/test/support";
 import { previewKinds } from "../core/model/preview";
 import type { PageKind, PlannerRequest } from "../core/model/types";
 import { getProfile } from "../core/profiles";
 import { createPdfWriter } from "../pdf/pdfkit-adapter";
-import { readPdf, testFonts } from "../pdf/test-support";
+import { readPdf, testFonts } from "../pdf/test/support";
 import { renderPlannerPdf, type RenderStep } from "./planner-pdf";
 import { renderPreviewPdf } from "./preview-pdf";
 

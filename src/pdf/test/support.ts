@@ -4,11 +4,11 @@
 import { readFileSync } from "node:fs";
 import { inflateSync } from "node:zlib";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
-import type { PdfFonts } from "./writer";
+import type { PdfFonts } from "../writer";
 
 const fontFile = (name: string): Uint8Array =>
   // A plain Uint8Array, as the plugin passes: Buffer is a subclass the browser runtimes never see.
-  new Uint8Array(readFileSync(new URL(`../../assets/fonts/${name}`, import.meta.url)));
+  new Uint8Array(readFileSync(new URL(`../../../assets/fonts/${name}`, import.meta.url)));
 
 export const testFonts = (): PdfFonts => ({
   regular: fontFile("AtkinsonHyperlegibleNext-Regular.ttf"),

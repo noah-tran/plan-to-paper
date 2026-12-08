@@ -9,7 +9,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { strings } from "../core/i18n";
 import { OutputError, planOutput, resolveConflict, writeOutput, type ConflictChoice, type OutputPlan, type OutputVault } from "./output";
 import type { OutputValues } from "./output-path";
-import { diffSnapshots, directoryVault, memoryVault, recording, type Snapshot, type TestVault } from "./test-support";
+import { diffSnapshots, directoryVault, memoryVault, recording, type Snapshot, type TestVault } from "./test/support";
 
 const text = strings();
 const values: OutputValues = { start: "2027-01-01", end: "2027-12-31", profile: "a5", orientation: "portrait", kind: "year" };

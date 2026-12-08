@@ -3,8 +3,8 @@
 // It sits apart from preview-pdf.test.ts because it replaces the model builder by one that notes what it was asked for.
 import { describe, expect, it, vi } from "vitest";
 import type { PlannerRequest } from "../core/model/types";
-import { request } from "../core/model/test-support";
-import { testFonts } from "../pdf/test-support";
+import { request } from "../core/model/test/support";
+import { testFonts } from "../pdf/test/support";
 
 const asked: PlannerRequest[] = [];
 vi.mock("../core/model/builder", async (importOriginal) => {

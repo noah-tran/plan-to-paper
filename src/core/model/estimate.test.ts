@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { buildPlanner, MAX_EXTRA_PAGES } from "./builder";
 import { addDays, rangeFor, type DateRange, type WeekStart } from "./dates";
 import { estimatePages } from "./estimate";
-import { request } from "./test-support";
+import { request } from "./test/support";
 import { BUILT_IN_SET_IDS, loadTemplateSet } from "../templates";
 import { TEMPLATE_SET_IDS } from "./types";
 

@@ -6,10 +6,10 @@ import { en } from "../i18n/en";
 import { renderPage } from "../layout/engine";
 import { renderPlanner } from "../layout/planner";
 import { parseTemplate } from "../layout/spec";
-import { RecordingWriter, outside, settings as layoutSettings } from "../layout/test-support";
+import { RecordingWriter, outside, settings as layoutSettings } from "../layout/test/support";
 import { toPageInput } from "../model/adapter";
 import { buildPlanner } from "../model/builder";
-import { request } from "../model/test-support";
+import { request } from "../model/test/support";
 import { loadTemplate, loadTemplateSet, TEMPLATE_IDS } from "../templates";
 import {
   contentBox,

@@ -1,7 +1,7 @@
 // The excerpt of a daily note: the section under a heading, as plain text, with a cap.
 import { describe, expect, it } from "vitest";
 import { capExcerpt, EXCERPT_MAX_CHARS, excerptOf, sectionText } from "./excerpt";
-import { cacheOf } from "./reader-test-support";
+import { cacheOf } from "./test/reader-support";
 
 /** The excerpt of a note given as text: the headings come from the stand-in cache. */
 function excerpt(content: string, heading = "Notes"): string | undefined {

@@ -2,7 +2,7 @@
 // dots below, and exactly the calls of a dot grid on a day without an excerpt.
 import { describe, expect, it } from "vitest";
 import { createContext } from "../context";
-import { outside, page, RecordingWriter, realFontRecorder, settings, type Op } from "../test-support";
+import { outside, page, RecordingWriter, realFontRecorder, settings, type Op } from "../test/support";
 import { BLOCK_TITLE_HEIGHT, EXCERPT_LINE_HEIGHT, ITEM_TEXT } from "../theme";
 import type { Box } from "../types";
 import { drawBlock, type BlockSpec } from "./index";

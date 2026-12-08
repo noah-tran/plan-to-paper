@@ -11,7 +11,7 @@ import { describe, expect, it } from "vitest";
 import { readFixtureNotes, readFixtureVault } from "../../test/support/reader-fixture";
 import { DEFAULT_SETTINGS } from "../settings";
 import { compareItems, readVault, type ReadItem, type ReaderSettings } from "./reader";
-import { fakeReaderVault } from "./reader-test-support";
+import { fakeReaderVault } from "./test/reader-support";
 
 const READER_DIR = new URL("../../test/vaults/reader/", import.meta.url);
 const FORMATS_DIR = new URL("../../test/vaults/formats/", import.meta.url);

@@ -14,7 +14,7 @@ const SRC = new URL("../../", import.meta.url);
 function productSources(): { path: string; code: string }[] {
   return (readdirSync(SRC, { recursive: true, encoding: "utf8" }) as string[])
     .map((p) => p.split("\\").join("/"))
-    .filter((p) => p.endsWith(".ts") && !p.endsWith(".test.ts") && !p.endsWith("test-support.ts") && !p.endsWith(".d.ts"))
+    .filter((p) => p.endsWith(".ts") && !p.endsWith(".test.ts") && !p.endsWith("test-support.ts") && !p.split("/").includes("test") && !p.endsWith(".d.ts"))
     .filter((p) => !p.startsWith("core/i18n/"))
     .map((path) => ({ path, code: readFileSync(new URL(path, SRC), "utf8") }));
 }

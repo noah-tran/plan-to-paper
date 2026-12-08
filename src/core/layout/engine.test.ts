@@ -7,7 +7,7 @@ import { obsidianUri } from "./blocks/dailyNoteLink";
 import { createContext } from "./context";
 import { renderDayPage } from "./engine";
 import { parseTemplate } from "./spec";
-import { outside, page, RecordingWriter, settings, task, type Op } from "./test-support";
+import { outside, page, RecordingWriter, settings, task, type Op } from "./test/support";
 import type { Box, LayoutItem } from "./types";
 
 const template = loadTemplate("day.standard");
