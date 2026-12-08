@@ -1,6 +1,6 @@
 // The real vault behind the reader's narrow interface (src/vault/reader.ts). With src/vault/obsidian-vault.ts, the only file of src/vault/
 // that knows Obsidian, and it imports only types: it needs no value of the API at runtime. It only reads. Everything it calls is
-// declared in the typings of Obsidian 0.13.8 (the oldest version that the manifest supports): `Vault.getMarkdownFiles()`,
+// declared in the typings of Obsidian 0.13.8 (older than the manifest's minimum, 1.4.0): `Vault.getMarkdownFiles()`,
 // `Vault.cachedRead(file)`, `MetadataCache.getFileCache(file)` (returns `CachedMetadata | null`) and `TFile.path` and
 // `TFile.basename`. The cache's `listItems` (with `task`), `frontmatter`, `headings` and `sections` of `CachedMetadata`, and the
 // `position` of each (start and end `Loc` with `line`), are declared there too. Lines count from 0.

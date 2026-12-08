@@ -17,7 +17,7 @@ npm ci
 
 ```bash
 npm run dev          # esbuild watch mode, rebuilds main.js on every change
-npm run lint         # ESLint on src and test
+npm run lint         # ESLint on src and test, then check that no Obsidian function is newer than minAppVersion
 npm run typecheck    # tsc: product code without Node types, then the tests
 npm test             # Vitest
 npm run build        # typecheck, production bundle to main.js, then the bundle checks

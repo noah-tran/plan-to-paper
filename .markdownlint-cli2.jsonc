@@ -5,7 +5,9 @@
     // Paragraphs are one line or wrap near 120; tables and URLs are long by nature.
     "MD013": false,
     // The issue templates use inline HTML comments.
-    "MD033": false
+    "MD033": false,
+    // Keep a Changelog repeats Added, Changed and Fixed under each version.
+    "MD024": { "siblings_only": true }
   },
   "ignores": [
     "**/node_modules/**",

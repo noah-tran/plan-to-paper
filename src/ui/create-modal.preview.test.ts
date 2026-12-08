@@ -18,8 +18,26 @@ vi.mock("obsidian", () => {
     width = 0;
     height = 0;
     attributes: Record<string, string> = {};
+    parent: FakeElement | undefined;
     constructor(readonly tag = "div") {}
     ownerDocument = { createElement: (tag: string) => new FakeElement(tag) };
+    /** Obsidian's helper: makes an element, adds it as the last child and returns it. */
+    createEl(tag: string, info: { cls?: string | string[]; text?: string } = {}): FakeElement {
+      const element = new FakeElement(tag);
+      element.className = Array.isArray(info.cls) ? info.cls.join(" ") : (info.cls ?? "");
+      element.textContent = info.text ?? "";
+      element.parent = this;
+      this.children.push(element);
+      return element;
+    }
+    /** Obsidian's helper: takes the element off its parent. */
+    detach(): void {
+      if (this.parent) this.parent.children = this.parent.children.filter((child) => child !== this);
+      this.parent = undefined;
+    }
+    createDiv(info?: { cls?: string | string[]; text?: string }): FakeElement {
+      return this.createEl("div", info);
+    }
     append(...nodes: FakeElement[]): void {
       this.children.push(...nodes);
     }
@@ -320,11 +338,13 @@ describe("the preview in the create dialog", () => {
     expect(requestsBuilt.every((built) => built.state.mode === "blank")).toBe(true);
   });
 
-  it("gives the renderer canvases made by the dialog's own document", async () => {
-    const { draws, thumbsOf } = open();
+  it("gives the renderer canvases made on the dialog's own element, and detached from it", async () => {
+    const { draws, thumbsOf, contentEl } = open();
     vi.advanceTimersByTime(PREVIEW_DEBOUNCE_MS);
     const [first] = thumbsOf(draws[0] as Draw, ["index"]);
     expect((first?.image as unknown as El).tag).toBe("canvas");
+    expect((first?.image as unknown as { parent: unknown }).parent).toBeUndefined();
+    expect(contentEl.children).not.toContain(first?.image);
   });
 
   it("shows the thumbnails when they are drawn, with an extra page when the form has extra pages", async () => {

@@ -20,13 +20,9 @@ export class OverwriteModal extends Modal {
     const { contentEl, titleEl } = this;
     const text = overwriteText(this.info);
     titleEl.textContent = text.title;
-    const doc = contentEl.ownerDocument;
-    for (const line of text.lines) {
-      const paragraph = doc.createElement("p");
-      paragraph.textContent = line;
-      contentEl.append(paragraph);
-    }
-    // Keep both is the call to action: it loses nothing. Replace is marked as the one that destroys.
+    for (const line of text.lines) contentEl.createEl("p", { text: line });
+    // Keep both is the call to action: it loses nothing. Replace is marked as the one that destroys. (`setWarning` is deprecated, but
+    // its replacement `setDestructive` is @since 1.13.0, above the minimum Obsidian version, 1.4.0.)
     new Setting(contentEl)
       .addButton((button) => button.setButtonText(text.replace).setWarning().onClick(() => this.pick("replace")))
       .addButton((button) => button.setButtonText(text.keepBoth).setCta().onClick(() => this.pick("keepBoth")))

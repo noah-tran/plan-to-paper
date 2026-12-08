@@ -90,12 +90,16 @@ export class CreateModal extends Modal {
       setting.settingEl.className = `${setting.settingEl.className} plan-to-paper-row`.trim();
       return setting;
     };
-    // A line of text under a row; `more` is a second class, so that a test can tell the lines apart.
-    const line = (className: string, more?: string): HTMLElement => {
-      const element = doc.createElement("div");
-      element.className = more === undefined ? className : [className, more].join(" ");
-      return element;
+    // A canvas for the preview, made on an element of the dialog (so it belongs to the dialog's own document, which in a pop-out window
+    // is not the main window's) and taken off it again: it is placed by the strip, not by the dialog.
+    const makeCanvas = (parent: HTMLElement): HTMLCanvasElement => {
+      const canvas = parent.createEl("canvas");
+      canvas.detach();
+      return canvas;
     };
+    // A line of text under a row, added to the dialog at once; `more` is a second class, so that a test can tell the lines apart.
+    const line = (className: string, more?: string): HTMLElement =>
+      contentEl.createDiv({ cls: more === undefined ? [className] : [className, more] });
     const dailyRow = (
       name: string,
       read: () => string,
@@ -116,7 +120,6 @@ export class CreateModal extends Modal {
       // The message of a value that is refused sits under its row, whatever the range says.
       const error = line("plan-to-paper-error", "plan-to-paper-daily-error");
       error.setAttribute("role", "alert");
-      contentEl.append(error);
       return { setting, input, error };
     };
     const dropdown = (name: string, options: () => readonly Option[], read: () => string, field: ChoiceField, desc?: string): Setting => {
@@ -128,7 +131,9 @@ export class CreateModal extends Modal {
         control.setValue(read());
         control.onChange((value) => this.choose(field, value));
         // A choice that was refused (it cannot be) goes back to what is held.
-        this.refreshers.push(() => control.setValue(read()));
+        this.refreshers.push(() => {
+          control.setValue(read());
+        });
       });
       return setting;
     };
@@ -154,7 +159,6 @@ export class CreateModal extends Modal {
     const summary = line("plan-to-paper-hint");
     const error = line("plan-to-paper-error");
     error.setAttribute("role", "alert");
-    contentEl.append(summary, error);
 
     dropdown(text.ui("templateSetName"), templateSetOptions, () => this.state.templateSet, "templateSet");
     dropdown(text.ui("profileSettingName"), profileOptions, () => this.state.profile, "profile");
@@ -173,7 +177,6 @@ export class CreateModal extends Modal {
     const format = dailyRow(text.ui("createDateFormatName"), () => this.state.dailyNotes.dateFormat, "dailyFormat");
     const found = line("plan-to-paper-hint", "plan-to-paper-daily-found");
     const warning = line("plan-to-paper-hint", "plan-to-paper-warning");
-    contentEl.append(found, warning);
 
     dropdown(text.ui("extraPagesName"), extraCountOptions, () => String(this.state.extraPages.count), "extraCount", text.ui("extraPagesDesc"));
     const extraKind = dropdown(text.ui("extraKindName"), extraKindOptions, () => this.state.extraPages.kind, "extraKind");
@@ -197,7 +200,7 @@ export class CreateModal extends Modal {
       const parts = createPreviewStrip(doc);
       contentEl.append(parts.strip, parts.note);
       this.preview = createPreviewController({
-        render: (request, control) => previewInit.render(request, { ...control, createCanvas: () => doc.createElement("canvas") }),
+        render: (request, control) => previewInit.render(request, { ...control, createCanvas: () => makeCanvas(contentEl) }),
         onChange: (state) => parts.show(state),
         setTimer: (callback, ms) => window.setTimeout(callback, ms),
         clearTimer: (timer) => window.clearTimeout(timer as number),
@@ -207,11 +210,9 @@ export class CreateModal extends Modal {
     const estimate = line("plan-to-paper-hint");
     // The privacy statement: said in both modes, while the daily-note link is on.
     const privacy = line("plan-to-paper-hint", "plan-to-paper-privacy");
-    contentEl.append(estimate, privacy);
     if (this.init.usingDefaults) {
       const note = line("plan-to-paper-hint");
       note.textContent = text.ui("defaultsNote");
-      contentEl.append(note);
     }
 
     let generate: ButtonComponent | undefined;

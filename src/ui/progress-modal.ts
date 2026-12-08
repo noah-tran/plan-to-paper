@@ -28,13 +28,9 @@ export class ProgressModal extends Modal {
     const { contentEl, titleEl } = this;
     const text = strings();
     titleEl.textContent = text.ui("progressTitle");
-    const doc = contentEl.ownerDocument;
-    const label = doc.createElement("p");
-    label.className = "plan-to-paper-progress-label";
-    const bar = doc.createElement("progress");
-    bar.className = "plan-to-paper-progress-bar";
+    const label = contentEl.createEl("p", { cls: "plan-to-paper-progress-label" });
+    const bar = contentEl.createEl("progress", { cls: "plan-to-paper-progress-bar" });
     bar.max = 1;
-    contentEl.append(label, bar);
     this.label = label;
     this.bar = bar;
     new Setting(contentEl).addButton((button) => {

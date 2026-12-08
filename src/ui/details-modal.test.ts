@@ -9,9 +9,19 @@ vi.mock("obsidian", () => {
     className = "";
     children: FakeElement[] = [];
     textContent = "";
-    ownerDocument = { createElement: (tag: string) => new FakeElement(tag) };
     constructor(tag = "div") {
       this.tag = tag;
+    }
+    /** Obsidian's helper: makes an element, adds it as the last child and returns it. */
+    createEl(tag: string, info: { cls?: string | string[]; text?: string } = {}): FakeElement {
+      const element = new FakeElement(tag);
+      element.className = Array.isArray(info.cls) ? info.cls.join(" ") : (info.cls ?? "");
+      element.textContent = info.text ?? "";
+      this.children.push(element);
+      return element;
+    }
+    createDiv(info?: { cls?: string | string[]; text?: string }): FakeElement {
+      return this.createEl("div", info);
     }
     append(...nodes: FakeElement[]): void {
       this.children.push(...nodes);

@@ -65,6 +65,33 @@ export default defineConfig(
     },
   },
   {
+    // A check of Obsidian's community-directory scan, for the code that ships (the files that the root tsconfig.json includes: type
+    // information is needed). Obsidian's controls have a then(): returning one from a callback that should return nothing is reported.
+    // (The scan's other checks that matter here: scripts/check-min-app-version.mjs, run by `npm run lint`, and the ban below.)
+    files: ["src/**/*.ts"],
+    ignores: ["src/**/*.test.ts", "src/**/test-support.ts", "src/**/test/**"],
+    languageOptions: { parserOptions: { projectService: true, tsconfigRootDir: import.meta.dirname } },
+    rules: {
+      "@typescript-eslint/no-misused-promises": "error",
+    },
+  },
+  {
+    // The scan reports `createElement(...)` on any document (`document` or `contentEl.ownerDocument`). The files that ship build
+    // their elements with Obsidian's `createEl`, `createDiv` and `createSpan`. The pure files are left out: src/ui/preview*.ts take
+    // a document that is passed in (see PURE_FILES), and the scan does not report them.
+    files: ["src/**/*.ts"],
+    ignores: ["src/**/*.test.ts", "src/**/test-support.ts", "src/**/test/**", ...PURE_FILES],
+    rules: {
+      "no-restricted-syntax": [
+        "error",
+        {
+          selector: "CallExpression[callee.property.name=/^createElement(NS)?$/]",
+          message: "Build elements with Obsidian's createEl, createDiv and createSpan, not createElement.",
+        },
+      ],
+    },
+  },
+  {
     // test/ holds the PDF check: Node APIs are fine there (it never ships), the Obsidian API is not.
     files: ["test/**/*.ts"],
     rules: {

@@ -42,7 +42,7 @@ turn it on. This works once the plugin is listed there.
 
 You can also build the three files from this repository (see [Development](#development)).
 
-Obsidian 0.13.8 or newer is required (the lowest version that has every function the plugin uses, per the API typings; the
+Obsidian 1.4.0 or newer is required (the lowest version that has every function the plugin uses, per the API typings; the
 plugin has not yet been run on a version that old). The plugin is **desktop only**: phones and tablets are not supported
 yet.
 
@@ -151,7 +151,7 @@ Requires Node 22.13 or newer (LTS lines 22, 24, 26), as required by Vitest 5 and
 npm ci            # install dependencies
 npm run dev       # esbuild watch mode, rebuilds main.js on every change
 npm test          # Vitest
-npm run lint      # ESLint on src and test
+npm run lint      # ESLint on src and test, then check that no Obsidian function is newer than minAppVersion
 npm run typecheck # tsc: product code without Node types, then the tests
 npm run build     # typecheck, production bundle to main.js, then check it has no Node built-ins, workers or eval
 npm run test:bundle  # after a build: run main.js in a vm context without Node globals, read the PDF back
@@ -196,6 +196,7 @@ release history.
 ├── scripts/
 │   ├── check-bundle.mjs        # Fails the build if main.js needs Node built-ins or has worker, eval or new Function code
 │   ├── check-lazy.mjs          # Fails the build if the PDF code is no longer loaded on first use
+│   ├── check-min-app-version.mjs # Fails the lint if an Obsidian function is newer than minAppVersion (by its @since)
 │   ├── smoke-bundle.mjs        # Runs the built main.js without Node globals and reads its PDF back
 │   ├── bench.mjs               # Generation timing benchmark (recorded, not a gate)
 │   ├── bench-entry.ts          # One benchmark case, run by bench.mjs

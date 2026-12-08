@@ -7,9 +7,39 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-09
+
+A maintenance release for what Obsidian's automated scan of the community plugin list reported for 0.1.1. It fixes the error and
+the other warnings, and keeps two warnings on purpose: the one that asks for the declarative settings definitions, and the
+deprecation of `setWarning` on the Replace button. Their replacements (the settings definitions API and `setDestructive`) are
+`@since` 1.13.0, above the new minimum of 1.4.0. The planners it makes are unchanged.
+
+### Added
+
+- `npm run lint` also runs `scripts/check-min-app-version.mjs`: it fails when the plugin uses an Obsidian function whose `@since`
+  version is newer than `minAppVersion`.
+- The lint fails on `createElement` and `createElementNS` in the code that ships, except in the pure files that take a document
+  passed in (`src/ui/preview-strip.ts` still builds its elements that way), and on a promise returned where a function that
+  returns nothing is expected.
+
+### Changed
+
+- The minimum Obsidian version is now 1.4.0 (it was 0.13.8). Obsidian's typings, and so its scan, date the functions the plugin
+  uses at 0.16.0 (`getLeaf`), 1.2.3 (`setDisabled`) and 1.4.0 (`createFolder`), and the manifest follows them. Versions below
+  1.4.0 were never tested, and Obsidian older than 1.4.0 keeps getting 0.1.1 through `versions.json`.
+
+### Fixed
+
+- The create dialog, the overwrite dialog, the progress window, the Details window and the settings tab build their elements with
+  Obsidian's helpers (`createEl`, `createDiv`) instead of `createElement` on the document of the dialog. The preview strip is
+  still built from the dialog's document.
+- The dialog's own refresher that puts a dropdown back to the stored value no longer returns one of Obsidian's controls, which
+  look like promises to a type-aware linter.
+
 ## [0.1.1] - 2026-12-08
 
-A maintenance release that meets the review rules for Obsidian's community plugin list. The planners it makes are unchanged.
+A maintenance release that fixes what a check against the published review rules for Obsidian's community plugin list found.
+The planners it makes are unchanged.
 
 ### Fixed
 

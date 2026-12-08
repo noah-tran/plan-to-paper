@@ -1,8 +1,8 @@
 // The real vault behind the writer's narrow interface (src/vault/output.ts). The only file of src/vault/ that imports
-// Obsidian. Everything it calls is public API declared since Obsidian 0.12.16 or earlier: getAbstractFileByPath (0.11.11),
-// createFolder, createBinary, modifyBinary, and the adapter's stat (0.12.2) and writeBinary. (The typings of 0.11.13 and
-// 0.12.16 declare `createFolder(path): Promise<void>`; the "@since 1.4.0" tag in current typings only marks its
-// `Promise<TFolder>` return type, and this adapter ignores the return value.)
+// Obsidian. Everything it calls is public API that the minimum Obsidian version (1.4.0, manifest.json) has: getAbstractFileByPath
+// (0.11.11), createFolder, createBinary, modifyBinary, and the adapter's stat (0.12.2) and writeBinary. (Older typings declare
+// `createFolder(path): Promise<void>`, and the "@since 1.4.0" tag in current typings marks its `Promise<TFolder>` return type,
+// which this adapter ignores. Obsidian's community scan reports the tag, so the minimum version follows it.)
 //
 // The vault's index is keyed by the exact path. A file system that ignores case (Windows, macOS) can hold an entry that the
 // index does not list under the path we ask for, and the index can lag behind the disk. So `stat` asks the index first and

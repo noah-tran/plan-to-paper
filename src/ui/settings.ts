@@ -22,6 +22,8 @@ interface Feedback {
   readonly error: HTMLElement;
 }
 
+// The tab is built with `Setting` in `display()`, not with `getSettingDefinitions()`: that API is @since 1.13.0, above the minimum
+// Obsidian version (1.4.0). Obsidian's scan warns about it, and the warning is accepted.
 export class PlanToPaperSettingTab extends PluginSettingTab {
   private saveTimer: number | undefined;
   /** What each text box holds now, valid or not, to keep the live lines in step with it. */
@@ -60,13 +62,12 @@ export class PlanToPaperSettingTab extends PluginSettingTab {
   private addField(field: SettingsField): void {
     const { name, desc } = fieldTexts(field);
     const setting = new Setting(this.containerEl).setName(name).setDesc(desc);
-    const doc = this.containerEl.ownerDocument;
-    const feedback: Feedback = { hint: doc.createElement("div"), error: doc.createElement("div") };
-    feedback.hint.className = "plan-to-paper-hint";
-    feedback.error.className = "plan-to-paper-error";
+    const feedback: Feedback = {
+      hint: setting.infoEl.createDiv({ cls: "plan-to-paper-hint" }),
+      error: setting.infoEl.createDiv({ cls: "plan-to-paper-error" }),
+    };
     feedback.error.setAttribute("role", "alert");
     feedback.error.hidden = true;
-    setting.infoEl.append(feedback.hint, feedback.error);
 
     switch (field.kind) {
       case "toggle":

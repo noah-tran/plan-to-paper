@@ -1,6 +1,6 @@
 {
   "name": "plan-to-paper",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "PDF plan templates: hyperlinked planners for print and e-ink, prefilled from your vault.",
   "private": true,
   "license": "MIT",
@@ -12,7 +12,7 @@
     "test": "vitest run",
     "test:bundle": "node scripts/smoke-bundle.mjs",
     "bench": "node scripts/bench.mjs",
-    "lint": "eslint src test"
+    "lint": "eslint src test && node scripts/check-min-app-version.mjs"
   },
   "engines": {
     "node": "^22.13.0 || ^24.0.0 || >=26.0.0"

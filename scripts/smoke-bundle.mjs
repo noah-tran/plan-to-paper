@@ -134,6 +134,24 @@ const fakeElement = (tag = "div") => {
     empty() {
       this.children.length = 0;
     },
+    // Obsidian's helpers: make an element, add it as the last child and return it.
+    createEl(childTag, info = {}) {
+      const child = fakeElement(childTag);
+      child.className = Array.isArray(info.cls) ? info.cls.join(" ") : (info.cls ?? "");
+      child.textContent = info.text ?? "";
+      child.parent = this;
+      this.children.push(child);
+      return child;
+    },
+    // Obsidian's helper: takes the element off its parent.
+    detach() {
+      const siblings = this.parent?.children; // in place: the dialog's children are the shared `lines`
+      if (siblings?.includes(this)) siblings.splice(siblings.indexOf(this), 1);
+      this.parent = undefined;
+    },
+    createDiv(info) {
+      return this.createEl("div", info);
+    },
   };
   return element;
 };
@@ -192,7 +210,8 @@ const obsidian = {
     constructor(app) {
       this.app = app;
       this.titleEl = {};
-      this.contentEl = { ownerDocument: { createElement: fakeElement }, append: (...nodes) => void lines.push(...nodes), empty() {} };
+      // The children of the dialog are the shared `lines`; `empty()` leaves them (the dialog's rows are kept for the checks after closing).
+      this.contentEl = Object.assign(fakeElement(), { ownerDocument: { createElement: fakeElement }, children: lines, empty() {} });
     }
     open() {
       const kept = { rows: rows.slice(), lines: lines.slice() };

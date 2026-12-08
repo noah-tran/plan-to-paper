@@ -15,15 +15,8 @@ export class DetailsModal extends Modal {
   override onOpen(): void {
     const { contentEl, titleEl } = this;
     titleEl.textContent = strings().ui("detailsTitle");
-    const doc = contentEl.ownerDocument;
-    const list = doc.createElement("ul");
-    list.className = "plan-to-paper-details-list";
-    for (const line of this.lines) {
-      const item = doc.createElement("li");
-      item.textContent = line;
-      list.append(item);
-    }
-    contentEl.append(list);
+    const list = contentEl.createEl("ul", { cls: "plan-to-paper-details-list" });
+    for (const line of this.lines) list.createEl("li", { text: line });
   }
 
   override onClose(): void {
