@@ -192,7 +192,7 @@ release history.
 │   ├── ISSUE_TEMPLATE/         # Bug report and feature request templates
 │   └── workflows/
 │       ├── ci.yml              # Markdown lint and link check, then plugin lint, test, build, bundle smoke test and benchmark
-│       └── release.yml         # On a tag: lint, test, build, build provenance, then a draft release
+│       └── release.yml         # On a tag: minAppVersion check, build, bundle smoke test, build provenance, then a draft release
 ├── scripts/
 │   ├── check-bundle.mjs        # Fails the build if main.js needs Node built-ins or has worker, eval or new Function code
 │   ├── check-lazy.mjs          # Fails the build if the PDF code is no longer loaded on first use

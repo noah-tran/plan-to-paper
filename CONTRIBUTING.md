@@ -62,10 +62,10 @@ The version is the same in four files, and the tag is the version without a `v`.
    - Add `"X.Y.Z": "<minimum Obsidian version>"` to `versions.json`.
 3. Update [CHANGELOG.md](CHANGELOG.md): move the entries from `[Unreleased]` to a new `## [X.Y.Z] - YYYY-MM-DD` section. The release
    notes are taken from that section.
-4. Run lint, test, build and test:bundle, commit (`chore: release X.Y.Z`) and merge to `main`.
+4. Run `npm run build`, commit (`chore: release X.Y.Z`) and merge to `main`.
 5. Push a tag equal to the version, for example `git tag -a X.Y.Z -m X.Y.Z` and `git push origin X.Y.Z`. The tag has no `v`; Obsidian
    needs it to be the same as `manifest.json`'s version.
 6. The [release workflow](.github/workflows/release.yml) fails unless the tag equals the version in `manifest.json`. Then it runs
-   lint, test, build and test:bundle, signs a build provenance attestation for `main.js`, `manifest.json` and `styles.css`, and
+   the `minAppVersion` check, the build and test:bundle (lint and the full tests run in CI on push), signs a build provenance attestation for `main.js`, `manifest.json` and `styles.css`, and
    creates a **draft** release with those three files and the notes from the changelog.
 7. The owner reads the draft and publishes it.
