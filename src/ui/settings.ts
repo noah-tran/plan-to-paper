@@ -17,13 +17,20 @@ export interface SettingsHost extends Plugin {
 /** Text typed in a box is saved this long after the last key, so that typing does not write the file on every key. */
 const SAVE_DELAY_MS = 500;
 
+// The shapes of `getSettingDefinitions()` that the tab uses, written here so that the code names no type newer than the minimum
+// Obsidian version; the compiler still checks them against Obsidian's own types through the override.
+type NoteDefinition = { name: string; desc: string; searchable: boolean };
+type FieldDefinition = { name: string; desc: string; render: (setting: Setting) => void };
+type SectionDefinition = { type: "group"; heading: string; items: FieldDefinition[] };
+
 interface Feedback {
   readonly hint: HTMLElement;
   readonly error: HTMLElement;
 }
 
-// The tab is built with `Setting` in `display()`, not with `getSettingDefinitions()`: that API is @since 1.13.0, above the minimum
-// Obsidian version (1.4.0). Obsidian's scan warns about it, and the warning is accepted.
+// Obsidian 1.13.0 and later build the tab from `getSettingDefinitions()`, which also puts the fields in the settings search; each
+// field is drawn by the same code as before through a `render` callback. Older versions (down to the minimum, 1.4.0) never call
+// that method and use `display()`.
 export class PlanToPaperSettingTab extends PluginSettingTab {
   private saveTimer: number | undefined;
   /** What each text box holds now, valid or not, to keep the live lines in step with it. */
@@ -32,6 +39,26 @@ export class PlanToPaperSettingTab extends PluginSettingTab {
 
   constructor(app: App, private readonly host: SettingsHost) {
     super(app, host);
+  }
+
+  override getSettingDefinitions(): (NoteDefinition | FieldDefinition | SectionDefinition)[] {
+    this.typed.clear();
+    this.refreshers.length = 0;
+    const text = strings();
+    const items: (NoteDefinition | FieldDefinition | SectionDefinition)[] = [];
+    const note = repairedNoteText(this.host.repaired);
+    if (note !== undefined) items.push({ name: "", desc: note, searchable: false });
+    for (const section of SETTINGS_SECTIONS) {
+      items.push({
+        type: "group",
+        heading: text.ui(section.heading),
+        items: section.fields.map((field) => {
+          const { name, desc } = fieldTexts(field);
+          return { name, desc, render: (setting: Setting) => this.fillField(setting, field) };
+        }),
+      });
+    }
+    return items;
   }
 
   override display(): void {
@@ -45,7 +72,7 @@ export class PlanToPaperSettingTab extends PluginSettingTab {
     if (note !== undefined) new Setting(containerEl).setDesc(note);
     for (const section of SETTINGS_SECTIONS) {
       new Setting(containerEl).setName(text.ui(section.heading)).setHeading();
-      for (const field of section.fields) this.addField(field);
+      for (const field of section.fields) this.fillField(new Setting(containerEl), field);
     }
   }
 
@@ -59,9 +86,9 @@ export class PlanToPaperSettingTab extends PluginSettingTab {
     if (this.saveTimer !== undefined) void this.flush();
   }
 
-  private addField(field: SettingsField): void {
+  private fillField(setting: Setting, field: SettingsField): void {
     const { name, desc } = fieldTexts(field);
-    const setting = new Setting(this.containerEl).setName(name).setDesc(desc);
+    setting.setName(name).setDesc(desc);
     const feedback: Feedback = {
       hint: setting.infoEl.createDiv({ cls: "plan-to-paper-hint" }),
       error: setting.infoEl.createDiv({ cls: "plan-to-paper-error" }),

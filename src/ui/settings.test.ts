@@ -186,6 +186,26 @@ describe("the settings tab", () => {
     expect(byName("Date properties").component?.placeholder).toBe("date, due, birthday");
   });
 
+  it("gives Obsidian 1.13 and later one group per section, whose rows are drawn like the ones of display()", () => {
+    const host = { settings: DEFAULT_SETTINGS, repaired: [], saveSettings: vi.fn(() => Promise.resolve()) };
+    const tab = new PlanToPaperSettingTab({} as never, host as never);
+    const items = tab.getSettingDefinitions() as unknown as {
+      type: string;
+      heading: string;
+      items: { name: string; render: (setting: unknown) => void }[];
+    }[];
+    expect(items.map((item) => item.heading)).toEqual(["Output", "Calendar", "Daily notes", "Prefill", "Page"]);
+    const rows = items.flatMap((item) => item.items);
+    expect(rows).toHaveLength(SETTINGS_SECTIONS.flatMap((s) => s.fields).length);
+    Setting.all.length = 0;
+    const SettingClass = Setting as unknown as new (parent: unknown) => FakeSetting;
+    const row = rows.find((r) => r.name === "Output folder");
+    const setting = new SettingClass({});
+    row?.render(setting);
+    expect(setting.name).toBe("Output folder");
+    expect(setting.component?.value).toBe("Planners");
+  });
+
   it("says so when stored values were repaired", () => {
     // By the name that the tab shows, in the order of the tab, never by the path in the code.
     const { settings } = open(DEFAULT_SETTINGS, ["page.profile", "output.folder", "page.schedule.startHour"]);
