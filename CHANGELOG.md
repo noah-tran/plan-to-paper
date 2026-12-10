@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.1.2] - 2026-12-09
+## [0.1.2] - 2026-12-10
 
 A maintenance release for what Obsidian's automated scan of the community plugin list reported for 0.1.1. It fixes the error and
 the other warnings, and keeps two warnings on purpose: the one that asks for the declarative settings definitions, and the
