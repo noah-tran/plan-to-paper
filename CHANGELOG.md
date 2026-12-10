@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-10
+
 ### Changed
 
 - The settings tab also gives Obsidian 1.13.0 and later its settings through `getSettingDefinitions()`, so they appear in
